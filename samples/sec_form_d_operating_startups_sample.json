@@ -1,0 +1,1017 @@
+[
+  {
+    "accessionNumber": "0002167777-26-000001",
+    "cik": "0002167777",
+    "entityName": "Aethera House, Inc.",
+    "entityType": "Corporation",
+    "jurisdictionOfInc": "DELAWARE",
+    "yearFounded": 2025,
+    "phone": "512-937-3378",
+    "street": "3571 Far West Blvd, #3460",
+    "city": "Austin",
+    "state": "TX",
+    "stateName": "TEXAS",
+    "zipCode": "78731",
+    "fullAddress": "3571 Far West Blvd, #3460, Austin, TX, 78731",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-02",
+    "dateOfFirstSale": "2026-09-30",
+    "industryGroup": "Other Technology",
+    "investmentFundType": null,
+    "isPooledInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "totalOfferingAmount": 870000,
+    "offeringAmountRaw": "870000",
+    "totalAmountSold": 870000,
+    "totalRemaining": 0,
+    "minimumInvestment": 20000,
+    "isEquity": false,
+    "isDebt": false,
+    "isOptionOrWarrant": false,
+    "totalInvestors": 11,
+    "hasNonAccreditedInvestors": false,
+    "federalExemptions": [
+      "06b"
+    ],
+    "executives": [
+      {
+        "name": "Gregory Brooks",
+        "relationships": [
+          "Executive Officer",
+          "Director"
+        ],
+        "clarification": "Chief Executive Officer, Secretary and Treasurer",
+        "city": "Austin",
+        "state": "TX"
+      }
+    ],
+    "executiveNames": [
+      "Gregory Brooks"
+    ],
+    "secFilingUrl": "https://www.sec.gov/Archives/edgar/data/2167777/000216777726000001/0002167777-26-000001-index.htm",
+    "secXmlUrl": "https://www.sec.gov/Archives/edgar/data/2167777/000216777726000001/primary_doc.xml",
+    "scrapedAt": "2026-12-02T14:52:31.997Z"
+  },
+  {
+    "accessionNumber": "0002165995-26-000001",
+    "cik": "0002165995",
+    "entityName": "Critical AI Research, Inc.",
+    "entityType": "Corporation",
+    "jurisdictionOfInc": "DELAWARE",
+    "yearFounded": 2026,
+    "phone": "415-250-2668",
+    "street": "6287 IN-15, ATTN: CRITICAL.AI",
+    "city": "LEESBURG",
+    "state": "IN",
+    "stateName": "INDIANA",
+    "zipCode": "46538",
+    "fullAddress": "6287 IN-15, ATTN: CRITICAL.AI, LEESBURG, IN, 46538",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-02",
+    "dateOfFirstSale": "2026-11-13",
+    "industryGroup": "Other Technology",
+    "investmentFundType": null,
+    "isPooledInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "totalOfferingAmount": 12040478,
+    "offeringAmountRaw": "12040478",
+    "totalAmountSold": 12040478,
+    "totalRemaining": 0,
+    "minimumInvestment": 0,
+    "isEquity": true,
+    "isDebt": false,
+    "isOptionOrWarrant": false,
+    "totalInvestors": 10,
+    "hasNonAccreditedInvestors": false,
+    "federalExemptions": [
+      "06b"
+    ],
+    "executives": [
+      {
+        "name": "Alex Levinson",
+        "relationships": [
+          "Executive Officer",
+          "Director"
+        ],
+        "clarification": null,
+        "city": "Leesburg",
+        "state": "IN"
+      },
+      {
+        "name": "Daniel Borges",
+        "relationships": [
+          "Executive Officer",
+          "Director"
+        ],
+        "clarification": null,
+        "city": "Leesburg",
+        "state": "IN"
+      },
+      {
+        "name": "David Campbell",
+        "relationships": [
+          "Executive Officer",
+          "Director"
+        ],
+        "clarification": null,
+        "city": "Leesburg",
+        "state": "IN"
+      }
+    ],
+    "executiveNames": [
+      "Alex Levinson",
+      "Daniel Borges",
+      "David Campbell"
+    ],
+    "secFilingUrl": "https://www.sec.gov/Archives/edgar/data/2165995/000216599526000001/0002165995-26-000001-index.htm",
+    "secXmlUrl": "https://www.sec.gov/Archives/edgar/data/2165995/000216599526000001/primary_doc.xml",
+    "scrapedAt": "2026-12-02T14:52:31.997Z"
+  },
+  {
+    "accessionNumber": "0002164520-26-000002",
+    "cik": "0002164520",
+    "entityName": "AeroPerch Inc.",
+    "entityType": "Corporation",
+    "jurisdictionOfInc": "DELAWARE",
+    "yearFounded": 2026,
+    "phone": "629-263-4994",
+    "street": "159 4th Ave N, Suite 100",
+    "city": "Nashville",
+    "state": "TN",
+    "stateName": "TENNESSEE",
+    "zipCode": "37219",
+    "fullAddress": "159 4th Ave N, Suite 100, Nashville, TN, 37219",
+    "formType": "D/A",
+    "isAmendment": true,
+    "filingDate": "2026-12-02",
+    "dateOfFirstSale": "2026-11-11",
+    "industryGroup": "Other Technology",
+    "investmentFundType": null,
+    "isPooledInvestmentFund": false,
+    "revenueRange": "No Revenues",
+    "totalOfferingAmount": 500000,
+    "offeringAmountRaw": "500000",
+    "totalAmountSold": 40000,
+    "totalRemaining": 460000,
+    "minimumInvestment": 5000,
+    "isEquity": false,
+    "isDebt": false,
+    "isOptionOrWarrant": true,
+    "totalInvestors": 3,
+    "hasNonAccreditedInvestors": true,
+    "federalExemptions": [
+      "06b"
+    ],
+    "executives": [
+      {
+        "name": "Jacob Callen Weber",
+        "relationships": [
+          "Executive Officer",
+          "Director"
+        ],
+        "clarification": null,
+        "city": "Rockville",
+        "state": "MD"
+      },
+      {
+        "name": "Joseph Edward Martingale",
+        "relationships": [
+          "Executive Officer",
+          "Director"
+        ],
+        "clarification": null,
+        "city": "Philadelphia",
+        "state": "PA"
+      },
+      {
+        "name": "Richard Mezzio Michael",
+        "relationships": [
+          "Director"
+        ],
+        "clarification": null,
+        "city": "Nashville",
+        "state": "TN"
+      }
+    ],
+    "executiveNames": [
+      "Jacob Callen Weber",
+      "Joseph Edward Martingale",
+      "Richard Mezzio Michael"
+    ],
+    "secFilingUrl": "https://www.sec.gov/Archives/edgar/data/2164520/000216452026000002/0002164520-26-000002-index.htm",
+    "secXmlUrl": "https://www.sec.gov/Archives/edgar/data/2164520/000216452026000002/primary_doc.xml",
+    "scrapedAt": "2026-12-02T14:52:31.997Z"
+  },
+  {
+    "accessionNumber": "0002141122-26-000002",
+    "cik": "0002141122",
+    "entityName": "GUDO INC.",
+    "entityType": "Corporation",
+    "jurisdictionOfInc": "DELAWARE",
+    "yearFounded": 2026,
+    "phone": "2059149899",
+    "street": "2151 Highland Avenue S, Suite 100",
+    "city": "Birmingham",
+    "state": "AL",
+    "stateName": "ALABAMA",
+    "zipCode": "35205",
+    "fullAddress": "2151 Highland Avenue S, Suite 100, Birmingham, AL, 35205",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-02",
+    "dateOfFirstSale": "2026-04-10",
+    "industryGroup": "Other Technology",
+    "investmentFundType": null,
+    "isPooledInvestmentFund": false,
+    "revenueRange": "No Revenues",
+    "totalOfferingAmount": 1000000,
+    "offeringAmountRaw": "1000000",
+    "totalAmountSold": 100000,
+    "totalRemaining": 900000,
+    "minimumInvestment": 25000,
+    "isEquity": false,
+    "isDebt": false,
+    "isOptionOrWarrant": true,
+    "totalInvestors": 3,
+    "hasNonAccreditedInvestors": false,
+    "federalExemptions": [
+      "06b"
+    ],
+    "executives": [
+      {
+        "name": "Chase Morrow",
+        "relationships": [
+          "Executive Officer",
+          "Director",
+          "Promoter"
+        ],
+        "clarification": null,
+        "city": "Birmingham",
+        "state": "AL"
+      },
+      {
+        "name": "Mike Mullen",
+        "relationships": [
+          "Executive Officer",
+          "Promoter"
+        ],
+        "clarification": null,
+        "city": "Birmingham",
+        "state": "AL"
+      }
+    ],
+    "executiveNames": [
+      "Chase Morrow",
+      "Mike Mullen"
+    ],
+    "secFilingUrl": "https://www.sec.gov/Archives/edgar/data/2141122/000214112226000002/0002141122-26-000002-index.htm",
+    "secXmlUrl": "https://www.sec.gov/Archives/edgar/data/2141122/000214112226000002/primary_doc.xml",
+    "scrapedAt": "2026-12-02T14:52:31.997Z"
+  },
+  {
+    "accessionNumber": "0002094936-26-000001",
+    "cik": "0002094936",
+    "entityName": "PooPoof, Inc.",
+    "entityType": "Corporation",
+    "jurisdictionOfInc": "DELAWARE",
+    "yearFounded": 2025,
+    "phone": "2032142164",
+    "street": "POOPOOF C/O CLIMATEHAVEN, 770 CHAPEL ST",
+    "city": "NEW HAVEN",
+    "state": "CT",
+    "stateName": "CONNECTICUT",
+    "zipCode": "06510",
+    "fullAddress": "POOPOOF C/O CLIMATEHAVEN, 770 CHAPEL ST, NEW HAVEN, CT, 06510",
+    "formType": "D/A",
+    "isAmendment": true,
+    "filingDate": "2026-12-02",
+    "dateOfFirstSale": "2025-10-21",
+    "industryGroup": "Other Technology",
+    "investmentFundType": null,
+    "isPooledInvestmentFund": false,
+    "revenueRange": "No Revenues",
+    "totalOfferingAmount": 1000000,
+    "offeringAmountRaw": "1000000",
+    "totalAmountSold": 505000,
+    "totalRemaining": 495000,
+    "minimumInvestment": 5000,
+    "isEquity": false,
+    "isDebt": false,
+    "isOptionOrWarrant": false,
+    "totalInvestors": 10,
+    "hasNonAccreditedInvestors": false,
+    "federalExemptions": [
+      "06b"
+    ],
+    "executives": [
+      {
+        "name": "Geneva Joi Hinkson",
+        "relationships": [
+          "Executive Officer"
+        ],
+        "clarification": null,
+        "city": "New Haven",
+        "state": "CT"
+      },
+      {
+        "name": "Isabella Milan Hinkson",
+        "relationships": [
+          "Executive Officer"
+        ],
+        "clarification": null,
+        "city": "New Haven",
+        "state": "CT"
+      }
+    ],
+    "executiveNames": [
+      "Geneva Joi Hinkson",
+      "Isabella Milan Hinkson"
+    ],
+    "secFilingUrl": "https://www.sec.gov/Archives/edgar/data/2094936/000209493626000001/0002094936-26-000001-index.htm",
+    "secXmlUrl": "https://www.sec.gov/Archives/edgar/data/2094936/000209493626000001/primary_doc.xml",
+    "scrapedAt": "2026-12-02T14:52:31.997Z"
+  },
+  {
+    "accessionNumber": "0002093398-26-000004",
+    "cik": "0002098269",
+    "entityName": "Vero AI, Inc.",
+    "entityType": "Corporation",
+    "jurisdictionOfInc": "NORTH CAROLINA",
+    "yearFounded": 2023,
+    "phone": "2162254006",
+    "street": "8007 UNION GROVE CHURCH RD",
+    "city": "CHAPEL HILL",
+    "state": "NC",
+    "stateName": "NORTH CAROLINA",
+    "zipCode": "27516",
+    "fullAddress": "8007 UNION GROVE CHURCH RD, CHAPEL HILL, NC, 27516",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-02",
+    "dateOfFirstSale": "2026-03-17",
+    "industryGroup": "Other Technology",
+    "investmentFundType": null,
+    "isPooledInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "totalOfferingAmount": 1000000,
+    "offeringAmountRaw": "1000000",
+    "totalAmountSold": 50000,
+    "totalRemaining": 950000,
+    "minimumInvestment": 25000,
+    "isEquity": false,
+    "isDebt": false,
+    "isOptionOrWarrant": true,
+    "totalInvestors": 2,
+    "hasNonAccreditedInvestors": false,
+    "federalExemptions": [
+      "06b"
+    ],
+    "executives": [
+      {
+        "name": "Eric Sydell",
+        "relationships": [
+          "Executive Officer",
+          "Director"
+        ],
+        "clarification": null,
+        "city": "Chapel Hill",
+        "state": "NC"
+      },
+      {
+        "name": "Michael Reeves",
+        "relationships": [
+          "Director"
+        ],
+        "clarification": null,
+        "city": "Chapel Hill",
+        "state": "NC"
+      }
+    ],
+    "executiveNames": [
+      "Eric Sydell",
+      "Michael Reeves"
+    ],
+    "secFilingUrl": "https://www.sec.gov/Archives/edgar/data/2098269/000209339826000004/0002093398-26-000004-index.htm",
+    "secXmlUrl": "https://www.sec.gov/Archives/edgar/data/2098269/000209339826000004/primary_doc.xml",
+    "scrapedAt": "2026-12-02T14:52:31.997Z"
+  },
+  {
+    "accessionNumber": "0002167433-26-000001",
+    "cik": "0002167433",
+    "entityName": "MiramBio, Inc.",
+    "entityType": "Corporation",
+    "jurisdictionOfInc": "DELAWARE",
+    "yearFounded": 2026,
+    "phone": "617-644-0329",
+    "street": "500 FORGE ROAD, SUITE 301",
+    "city": "WATERTOWN",
+    "state": "MA",
+    "stateName": "MASSACHUSETTS",
+    "zipCode": "02472",
+    "fullAddress": "500 FORGE ROAD, SUITE 301, WATERTOWN, MA, 02472",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-01",
+    "dateOfFirstSale": "2026-11-24",
+    "industryGroup": "Biotechnology",
+    "investmentFundType": null,
+    "isPooledInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "totalOfferingAmount": 2800000,
+    "offeringAmountRaw": "2800000",
+    "totalAmountSold": 2800000,
+    "totalRemaining": 0,
+    "minimumInvestment": 0,
+    "isEquity": true,
+    "isDebt": false,
+    "isOptionOrWarrant": false,
+    "totalInvestors": 5,
+    "hasNonAccreditedInvestors": false,
+    "federalExemptions": [
+      "06b"
+    ],
+    "executives": [
+      {
+        "name": "Andrew Phillips",
+        "relationships": [
+          "Executive Officer",
+          "Director"
+        ],
+        "clarification": null,
+        "city": "Watertown",
+        "state": "MA"
+      },
+      {
+        "name": "John Athanasopoulos",
+        "relationships": [
+          "Executive Officer"
+        ],
+        "clarification": null,
+        "city": "Watertown",
+        "state": "MA"
+      },
+      {
+        "name": "Ali Behbahani",
+        "relationships": [
+          "Director"
+        ],
+        "clarification": null,
+        "city": "Watertown",
+        "state": "MA"
+      },
+      {
+        "name": "Carlo Rizzuto",
+        "relationships": [
+          "Director"
+        ],
+        "clarification": null,
+        "city": "Watertown",
+        "state": "MA"
+      }
+    ],
+    "executiveNames": [
+      "Andrew Phillips",
+      "John Athanasopoulos",
+      "Ali Behbahani",
+      "Carlo Rizzuto"
+    ],
+    "secFilingUrl": "https://www.sec.gov/Archives/edgar/data/2167433/000216743326000001/0002167433-26-000001-index.htm",
+    "secXmlUrl": "https://www.sec.gov/Archives/edgar/data/2167433/000216743326000001/primary_doc.xml",
+    "scrapedAt": "2026-12-02T14:52:31.997Z"
+  },
+  {
+    "accessionNumber": "0002167426-26-000001",
+    "cik": "0002167426",
+    "entityName": "BellatrixBio, Inc.",
+    "entityType": "Corporation",
+    "jurisdictionOfInc": "DELAWARE",
+    "yearFounded": 2026,
+    "phone": "617-644-0329",
+    "street": "500 FORGE ROAD, SUITE 301",
+    "city": "WATERTOWN",
+    "state": "MA",
+    "stateName": "MASSACHUSETTS",
+    "zipCode": "02472",
+    "fullAddress": "500 FORGE ROAD, SUITE 301, WATERTOWN, MA, 02472",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-01",
+    "dateOfFirstSale": "2026-11-24",
+    "industryGroup": "Biotechnology",
+    "investmentFundType": null,
+    "isPooledInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "totalOfferingAmount": 12450000,
+    "offeringAmountRaw": "12450000",
+    "totalAmountSold": 12450000,
+    "totalRemaining": 0,
+    "minimumInvestment": 0,
+    "isEquity": true,
+    "isDebt": false,
+    "isOptionOrWarrant": false,
+    "totalInvestors": 7,
+    "hasNonAccreditedInvestors": false,
+    "federalExemptions": [
+      "06b"
+    ],
+    "executives": [
+      {
+        "name": "Andrew Phillips",
+        "relationships": [
+          "Executive Officer",
+          "Director"
+        ],
+        "clarification": null,
+        "city": "Watertown",
+        "state": "MA"
+      },
+      {
+        "name": "John Athanasopoulos",
+        "relationships": [
+          "Executive Officer"
+        ],
+        "clarification": null,
+        "city": "Watertown",
+        "state": "MA"
+      },
+      {
+        "name": "Ali Behbahani",
+        "relationships": [
+          "Director"
+        ],
+        "clarification": null,
+        "city": "Watertown",
+        "state": "MA"
+      },
+      {
+        "name": "Carlo Rizzuto",
+        "relationships": [
+          "Director"
+        ],
+        "clarification": null,
+        "city": "Watertown",
+        "state": "MA"
+      }
+    ],
+    "executiveNames": [
+      "Andrew Phillips",
+      "John Athanasopoulos",
+      "Ali Behbahani",
+      "Carlo Rizzuto"
+    ],
+    "secFilingUrl": "https://www.sec.gov/Archives/edgar/data/2167426/000216742626000001/0002167426-26-000001-index.htm",
+    "secXmlUrl": "https://www.sec.gov/Archives/edgar/data/2167426/000216742626000001/primary_doc.xml",
+    "scrapedAt": "2026-12-02T14:52:31.997Z"
+  },
+  {
+    "accessionNumber": "0002167346-26-000001",
+    "cik": "0002167346",
+    "entityName": "X1 Wealth Technologies, Inc.",
+    "entityType": "Corporation",
+    "jurisdictionOfInc": "DELAWARE",
+    "yearFounded": 2025,
+    "phone": "8582958234",
+    "street": "7660 FAY AVE, STE H141",
+    "city": "LA JOLLA",
+    "state": "CA",
+    "stateName": "CALIFORNIA",
+    "zipCode": "92037",
+    "fullAddress": "7660 FAY AVE, STE H141, LA JOLLA, CA, 92037",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-01",
+    "dateOfFirstSale": "2026-09-18",
+    "industryGroup": "Other Technology",
+    "investmentFundType": null,
+    "isPooledInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "totalOfferingAmount": 500000,
+    "offeringAmountRaw": "500000",
+    "totalAmountSold": 250000,
+    "totalRemaining": 250000,
+    "minimumInvestment": 0,
+    "isEquity": false,
+    "isDebt": false,
+    "isOptionOrWarrant": false,
+    "totalInvestors": 1,
+    "hasNonAccreditedInvestors": false,
+    "federalExemptions": [
+      "06b"
+    ],
+    "executives": [
+      {
+        "name": "Mathieu Ian Silverstein",
+        "relationships": [
+          "Executive Officer",
+          "Director"
+        ],
+        "clarification": "Chief Executive Officer and sole director",
+        "city": "LA JOLLA",
+        "state": "CA"
+      },
+      {
+        "name": "Jex Musa",
+        "relationships": [
+          "Executive Officer"
+        ],
+        "clarification": "Chief Operating Officer",
+        "city": "LA JOLLA",
+        "state": "CA"
+      }
+    ],
+    "executiveNames": [
+      "Mathieu Ian Silverstein",
+      "Jex Musa"
+    ],
+    "secFilingUrl": "https://www.sec.gov/Archives/edgar/data/2167346/000216734626000001/0002167346-26-000001-index.htm",
+    "secXmlUrl": "https://www.sec.gov/Archives/edgar/data/2167346/000216734626000001/primary_doc.xml",
+    "scrapedAt": "2026-12-02T14:52:31.997Z"
+  },
+  {
+    "accessionNumber": "0002166467-26-000001",
+    "cik": "0002166467",
+    "entityName": "BRILL Neurotech, Inc.",
+    "entityType": "Corporation",
+    "jurisdictionOfInc": "DELAWARE",
+    "yearFounded": 2025,
+    "phone": "(814) 242-7633",
+    "street": "21 S. EVERGREEN AVE, SUITE 200-146",
+    "city": "ARLINGTON HEIGHTS",
+    "state": "IL",
+    "stateName": "ILLINOIS",
+    "zipCode": "60005",
+    "fullAddress": "21 S. EVERGREEN AVE, SUITE 200-146, ARLINGTON HEIGHTS, IL, 60005",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-01",
+    "dateOfFirstSale": "2025-06-18",
+    "industryGroup": "Biotechnology",
+    "investmentFundType": null,
+    "isPooledInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "totalOfferingAmount": 3000000,
+    "offeringAmountRaw": "3000000",
+    "totalAmountSold": 1750000,
+    "totalRemaining": 1250000,
+    "minimumInvestment": 1,
+    "isEquity": false,
+    "isDebt": false,
+    "isOptionOrWarrant": true,
+    "totalInvestors": 10,
+    "hasNonAccreditedInvestors": false,
+    "federalExemptions": [
+      "06b"
+    ],
+    "executives": [
+      {
+        "name": "Mehmet Gunal",
+        "relationships": [
+          "Executive Officer",
+          "Director"
+        ],
+        "clarification": null,
+        "city": "ARLINGTON HEIGHTS",
+        "state": "IL"
+      },
+      {
+        "name": "Corbett Drummey",
+        "relationships": [
+          "Executive Officer",
+          "Director"
+        ],
+        "clarification": null,
+        "city": "ARLINGTON HEIGHTS",
+        "state": "IL"
+      }
+    ],
+    "executiveNames": [
+      "Mehmet Gunal",
+      "Corbett Drummey"
+    ],
+    "secFilingUrl": "https://www.sec.gov/Archives/edgar/data/2166467/000216646726000001/0002166467-26-000001-index.htm",
+    "secXmlUrl": "https://www.sec.gov/Archives/edgar/data/2166467/000216646726000001/primary_doc.xml",
+    "scrapedAt": "2026-12-02T14:52:31.997Z"
+  },
+  {
+    "accessionNumber": "0002165590-26-000001",
+    "cik": "0002165590",
+    "entityName": "Fortress Technologies Inc",
+    "entityType": "Corporation",
+    "jurisdictionOfInc": "DELAWARE",
+    "yearFounded": 2026,
+    "phone": "435-383-4441",
+    "street": "478 S 2000 W, STE 117",
+    "city": "SPRINGVILLE",
+    "state": "UT",
+    "stateName": "UTAH",
+    "zipCode": "84663",
+    "fullAddress": "478 S 2000 W, STE 117, SPRINGVILLE, UT, 84663",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-01",
+    "dateOfFirstSale": "2026-11-24",
+    "industryGroup": "Other Technology",
+    "investmentFundType": null,
+    "isPooledInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "totalOfferingAmount": 500000,
+    "offeringAmountRaw": "500000",
+    "totalAmountSold": 50000,
+    "totalRemaining": 450000,
+    "minimumInvestment": 0,
+    "isEquity": false,
+    "isDebt": false,
+    "isOptionOrWarrant": true,
+    "totalInvestors": 1,
+    "hasNonAccreditedInvestors": false,
+    "federalExemptions": [
+      "06b"
+    ],
+    "executives": [
+      {
+        "name": "Todd Westra Gerald",
+        "relationships": [
+          "Executive Officer"
+        ],
+        "clarification": null,
+        "city": "Springville",
+        "state": "UT"
+      }
+    ],
+    "executiveNames": [
+      "Todd Westra Gerald"
+    ],
+    "secFilingUrl": "https://www.sec.gov/Archives/edgar/data/2165590/000216559026000001/0002165590-26-000001-index.htm",
+    "secXmlUrl": "https://www.sec.gov/Archives/edgar/data/2165590/000216559026000001/primary_doc.xml",
+    "scrapedAt": "2026-12-02T14:52:31.997Z"
+  },
+  {
+    "accessionNumber": "0002165307-26-000001",
+    "cik": "0002165307",
+    "entityName": "Intrafield Inc.",
+    "entityType": "Corporation",
+    "jurisdictionOfInc": "DELAWARE",
+    "yearFounded": 2026,
+    "phone": "8312477246",
+    "street": "10800 E SULPHUR MOUNTAIN ROAD",
+    "city": "OJAI",
+    "state": "CA",
+    "stateName": "CALIFORNIA",
+    "zipCode": "93023",
+    "fullAddress": "10800 E SULPHUR MOUNTAIN ROAD, OJAI, CA, 93023",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-01",
+    "dateOfFirstSale": "2026-10-29",
+    "industryGroup": "Other Technology",
+    "investmentFundType": null,
+    "isPooledInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "totalOfferingAmount": 1000000,
+    "offeringAmountRaw": "1000000",
+    "totalAmountSold": 1000000,
+    "totalRemaining": 0,
+    "minimumInvestment": 0,
+    "isEquity": true,
+    "isDebt": false,
+    "isOptionOrWarrant": true,
+    "totalInvestors": 1,
+    "hasNonAccreditedInvestors": false,
+    "federalExemptions": [
+      "06b"
+    ],
+    "executives": [
+      {
+        "name": "Michael Steven Siegel",
+        "relationships": [
+          "Executive Officer",
+          "Director",
+          "Promoter"
+        ],
+        "clarification": "Chief Executive Officer, President, Chairperson of the Board, and Secretary.",
+        "city": "Ojai",
+        "state": "CA"
+      },
+      {
+        "name": "Riaz Valani",
+        "relationships": [
+          "Director"
+        ],
+        "clarification": "Preferred Director designated by Prometheia, LLC.",
+        "city": "Miami",
+        "state": "FL"
+      },
+      {
+        "name": "Aneel Singh Chima",
+        "relationships": [
+          "Director"
+        ],
+        "clarification": "At-Large Director.",
+        "city": "Ojai",
+        "state": "CA"
+      }
+    ],
+    "executiveNames": [
+      "Michael Steven Siegel",
+      "Riaz Valani",
+      "Aneel Singh Chima"
+    ],
+    "secFilingUrl": "https://www.sec.gov/Archives/edgar/data/2165307/000216530726000001/0002165307-26-000001-index.htm",
+    "secXmlUrl": "https://www.sec.gov/Archives/edgar/data/2165307/000216530726000001/primary_doc.xml",
+    "scrapedAt": "2026-12-02T14:52:31.997Z"
+  },
+  {
+    "accessionNumber": "0002162910-26-000003",
+    "cik": "0002162910",
+    "entityName": "Soliton ID, Inc.",
+    "entityType": "Corporation",
+    "jurisdictionOfInc": "DELAWARE",
+    "yearFounded": 2026,
+    "phone": "438-926-7659",
+    "street": "4599 AVENUE CLANRANALD, SUITE 810",
+    "city": "MONTREAL",
+    "state": "A8",
+    "stateName": "QUEBEC, CANADA",
+    "zipCode": "H3X 0B1",
+    "fullAddress": "4599 AVENUE CLANRANALD, SUITE 810, MONTREAL, A8, H3X 0B1",
+    "formType": "D/A",
+    "isAmendment": true,
+    "filingDate": "2026-12-01",
+    "dateOfFirstSale": "2026-10-16",
+    "industryGroup": "Other Technology",
+    "investmentFundType": null,
+    "isPooledInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "totalOfferingAmount": 1600000,
+    "offeringAmountRaw": "1600000",
+    "totalAmountSold": 1569623,
+    "totalRemaining": 30377,
+    "minimumInvestment": 0,
+    "isEquity": false,
+    "isDebt": false,
+    "isOptionOrWarrant": false,
+    "totalInvestors": 4,
+    "hasNonAccreditedInvestors": false,
+    "federalExemptions": [
+      "06b"
+    ],
+    "executives": [
+      {
+        "name": "Georges Abou-Rjeili",
+        "relationships": [
+          "Executive Officer",
+          "Director"
+        ],
+        "clarification": null,
+        "city": "Montreal",
+        "state": "A8"
+      }
+    ],
+    "executiveNames": [
+      "Georges Abou-Rjeili"
+    ],
+    "secFilingUrl": "https://www.sec.gov/Archives/edgar/data/2162910/000216291026000003/0002162910-26-000003-index.htm",
+    "secXmlUrl": "https://www.sec.gov/Archives/edgar/data/2162910/000216291026000003/primary_doc.xml",
+    "scrapedAt": "2026-12-02T14:52:31.997Z"
+  },
+  {
+    "accessionNumber": "0002158681-26-000001",
+    "cik": "0002158681",
+    "entityName": "Crimson Rose, LLC",
+    "entityType": "Limited Liability Company",
+    "jurisdictionOfInc": "DELAWARE",
+    "yearFounded": 2026,
+    "phone": "650-260-3189",
+    "street": "100 CONGRESS AVENUE, SUITE 1100",
+    "city": "AUSTIN",
+    "state": "TX",
+    "stateName": "TEXAS",
+    "zipCode": "78701",
+    "fullAddress": "100 CONGRESS AVENUE, SUITE 1100, AUSTIN, TX, 78701",
+    "formType": "D",
+    "isAmendment": false,
+    "filingDate": "2026-12-01",
+    "dateOfFirstSale": "2026-11-30",
+    "industryGroup": "Other Technology",
+    "investmentFundType": null,
+    "isPooledInvestmentFund": false,
+    "revenueRange": "Decline to Disclose",
+    "totalOfferingAmount": 1500000,
+    "offeringAmountRaw": "1500000",
+    "totalAmountSold": 1500000,
+    "totalRemaining": 0,
+    "minimumInvestment": 0,
+    "isEquity": true,
+    "isDebt": false,
+    "isOptionOrWarrant": false,
+    "totalInvestors": 18,
+    "hasNonAccreditedInvestors": false,
+    "federalExemptions": [
+      "06b",
+      "3C",
+      "3C.1"
+    ],
+    "executives": [
+      {
+        "name": "N/A Helianthus Management, LLC",
+        "relationships": [
+          "Director"
+        ],
+        "clarification": "Managing Member of Issuer",
+        "city": "Austin",
+        "state": "TX"
+      },
+      {
+        "name": "James Fickel",
+        "relationships": [
+          "Director"
+        ],
+        "clarification": "Managing Member of Managing Member of Issuer",
+        "city": "Austin",
+        "state": "TX"
+      }
+    ],
+    "executiveNames": [
+      "N/A Helianthus Management, LLC",
+      "James Fickel"
+    ],
+    "secFilingUrl": "https://www.sec.gov/Archives/edgar/data/2158681/000215868126000001/0002158681-26-000001-index.htm",
+    "secXmlUrl": "https://www.sec.gov/Archives/edgar/data/2158681/000215868126000001/primary_doc.xml",
+    "scrapedAt": "2026-12-02T14:52:31.997Z"
+  },
+  {
+    "accessionNumber": "0002141171-26-000002",
+    "cik": "0002141171",
+    "entityName": "Fabric8, Inc.",
+    "entityType": "Corporation",
+    "jurisdictionOfInc": "DELAWARE",
+    "yearFounded": 2026,
+    "phone": "5102555730",
+    "street": "775 41ST AVENUE",
+    "city": "SAN FRANCISCO",
+    "state": "CA",
+    "stateName": "CALIFORNIA",
+    "zipCode": "94121",
+    "fullAddress": "775 41ST AVENUE, SAN FRANCISCO, CA, 94121",
+    "formType": "D/A",
+    "isAmendment": true,
+    "filingDate": "2026-12-01",
+    "dateOfFirstSale": "2026-06-01",
+    "industryGroup": "Other Technology",
+    "investmentFundType": null,
+    "isPooledInvestmentFund": false,
+    "revenueRange": "$1 - $1,000,000",
+    "totalOfferingAmount": 500000,
+    "offeringAmountRaw": "500000",
+    "totalAmountSold": 465000,
+    "totalRemaining": 35000,
+    "minimumInvestment": 5000,
+    "isEquity": false,
+    "isDebt": false,
+    "isOptionOrWarrant": false,
+    "totalInvestors": 9,
+    "hasNonAccreditedInvestors": false,
+    "federalExemptions": [
+      "06b"
+    ],
+    "executives": [
+      {
+        "name": "Daniel Tianming Chen",
+        "relationships": [
+          "Executive Officer"
+        ],
+        "clarification": null,
+        "city": "San Francisco",
+        "state": "CA"
+      },
+      {
+        "name": "Fei Pan",
+        "relationships": [
+          "Executive Officer"
+        ],
+        "clarification": null,
+        "city": "San Francisco",
+        "state": "CA"
+      },
+      {
+        "name": "Zihan Zhang",
+        "relationships": [
+          "Executive Officer"
+        ],
+        "clarification": null,
+        "city": "Toronto",
+        "state": "A6"
+      }
+    ],
+    "executiveNames": [
+      "Daniel Tianming Chen",
+      "Fei Pan",
+      "Zihan Zhang"
+    ],
+    "secFilingUrl": "https://www.sec.gov/Archives/edgar/data/2141171/000214117126000002/0002141171-26-000002-index.htm",
+    "secXmlUrl": "https://www.sec.gov/Archives/edgar/data/2141171/000214117126000002/primary_doc.xml",
+    "scrapedAt": "2026-12-02T14:52:31.997Z"
+  }
+]

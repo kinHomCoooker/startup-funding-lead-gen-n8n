@@ -1,0 +1,975 @@
+[
+  {
+    "companyId": "28827",
+    "name": "Airgoods",
+    "slug": "airgoods",
+    "ycUrl": "https://www.ycombinator.com/companies/airgoods",
+    "website": "https://airgoods.com/",
+    "oneLiner": "The modern distributor for grocers.",
+    "longDescription": "Trusted by independent grocers across America, Airgoods is the AI-native distributor transforming how stores discover, order, and sell the products their customers want. \r\n\r\nBy combining proprietary data with automation across discovery, purchasing, receiving, and merchandising, Airgoods gives independent grocers the intelligence and operating leverage once reserved for the largest retail chains.",
+    "batch": "Summer 2023",
+    "status": "Active",
+    "stage": "Early",
+    "teamSize": 10,
+    "yearFounded": 2023,
+    "industry": "B2B",
+    "subindustry": "B2B -> Retail",
+    "industries": [
+      "B2B",
+      "Retail"
+    ],
+    "tags": [
+      "Grocery",
+      "Supply Chain",
+      "Food & Beverage"
+    ],
+    "location": "New York City, NY, USA",
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "isHiring": true,
+    "topCompany": false,
+    "nonprofit": false,
+    "logoUrl": "https://bookface-images.s3.amazonaws.com/small_logos/d261d8dfa76354809d8e5792b2d21ef5d258f8d5.png",
+    "linkedinUrl": "https://www.linkedin.com/company/airgoods",
+    "twitterUrl": null,
+    "githubUrl": null,
+    "crunchbaseUrl": null,
+    "openJobsCount": 3,
+    "founders": [
+      {
+        "name": "Aaron Farr",
+        "title": "Co-founder & CEO",
+        "linkedinUrl": "https://linkedin.com/in/aaron-farr",
+        "twitterUrl": null
+      },
+      {
+        "name": "Paolo Carroll",
+        "title": "Founder",
+        "linkedinUrl": "https://linkedin.com/in/paolo-antici-carroll-8b0241192",
+        "twitterUrl": null
+      },
+      {
+        "name": "Elian Haddock",
+        "title": "Founder",
+        "linkedinUrl": "https://linkedin.com/in/elianhaddock",
+        "twitterUrl": null
+      }
+    ],
+    "founderNames": [
+      "Aaron Farr",
+      "Paolo Carroll",
+      "Elian Haddock"
+    ],
+    "founderLinkedIns": [
+      "https://linkedin.com/in/aaron-farr",
+      "https://linkedin.com/in/paolo-antici-carroll-8b0241192",
+      "https://linkedin.com/in/elianhaddock"
+    ],
+    "launchedAt": "2023-07-18T17:02:12.000Z",
+    "scrapedAt": "2026-12-02T14:49:47.005Z"
+  },
+  {
+    "companyId": "28792",
+    "name": "AIVideo.com",
+    "slug": "aivideo-com",
+    "ycUrl": "https://www.ycombinator.com/companies/aivideo-com",
+    "website": "https://aivideo.com",
+    "oneLiner": "Superhuman video production as a service",
+    "longDescription": "Superhuman video production as a service",
+    "batch": "Summer 2023",
+    "status": "Active",
+    "stage": "Early",
+    "teamSize": 12,
+    "yearFounded": 2023,
+    "industry": "B2B",
+    "subindustry": "B2B",
+    "industries": [
+      "B2B"
+    ],
+    "tags": [],
+    "location": "San Francisco, CA, USA; Remote",
+    "regions": [
+      "United States of America",
+      "America / Canada",
+      "Remote",
+      "Fully Remote"
+    ],
+    "isHiring": true,
+    "topCompany": false,
+    "nonprofit": false,
+    "logoUrl": "https://bookface-images.s3.amazonaws.com/small_logos/d03c30b0113defcc8d68006b720c0d4b33928099.png",
+    "linkedinUrl": null,
+    "twitterUrl": "https://x.com/AIVideoDotCom",
+    "githubUrl": null,
+    "crunchbaseUrl": null,
+    "openJobsCount": 2,
+    "founders": [
+      {
+        "name": "Justin Harvey",
+        "title": "Founder",
+        "linkedinUrl": "https://linkedin.com/in/justin-harvey-68a963b6",
+        "twitterUrl": null
+      },
+      {
+        "name": "Eduardo Faraday",
+        "title": "Founder",
+        "linkedinUrl": "https://linkedin.com/in/edufaraday",
+        "twitterUrl": "https://twitter.com/EduardoFaraday"
+      },
+      {
+        "name": "Orestis Lykouropoulos",
+        "title": "Founder",
+        "linkedinUrl": "https://linkedin.com/in/olykos",
+        "twitterUrl": "https://twitter.com/orestislykos"
+      }
+    ],
+    "founderNames": [
+      "Justin Harvey",
+      "Eduardo Faraday",
+      "Orestis Lykouropoulos"
+    ],
+    "founderLinkedIns": [
+      "https://linkedin.com/in/justin-harvey-68a963b6",
+      "https://linkedin.com/in/edufaraday",
+      "https://linkedin.com/in/olykos"
+    ],
+    "launchedAt": "2023-07-23T00:10:04.000Z",
+    "scrapedAt": "2026-12-02T14:49:47.005Z"
+  },
+  {
+    "companyId": "27086",
+    "name": "AiPrise",
+    "slug": "aiprise",
+    "ycUrl": "https://www.ycombinator.com/companies/aiprise",
+    "website": "https://aiprise.com/",
+    "oneLiner": "AI-powered Global Compliance Platform",
+    "longDescription": "AiPrise is an AI-powered compliance platform for KYB, KYC and AML. Fintechs, payment companies, crypto and stablecoin platforms, and marketplaces use AiPrise to verify and onboard businesses and individuals in 200+ countries in minutes, not weeks. One API connects to 500+ government registries and data sources. AI agents review KYB cases, detect identity fraud, screen against sanctions and watchlists, read documents and check business websites. AiPrise is SOC 2 Type II compliant, backed by Y Combinator and Headline, and trusted by 150+ companies worldwide. Headquartered in San Jose, California.",
+    "batch": "Summer 2022",
+    "status": "Active",
+    "stage": "Early",
+    "teamSize": 65,
+    "yearFounded": 2022,
+    "industry": "Fintech",
+    "subindustry": "Fintech",
+    "industries": [
+      "Fintech"
+    ],
+    "tags": [
+      "Fintech",
+      "B2B",
+      "Identity",
+      "Compliance",
+      "Regtech"
+    ],
+    "location": "San Francisco, CA, USA",
+    "regions": [
+      "United States of America",
+      "America / Canada",
+      "Remote",
+      "Partly Remote"
+    ],
+    "isHiring": true,
+    "topCompany": false,
+    "nonprofit": false,
+    "logoUrl": "https://bookface-images.s3.amazonaws.com/small_logos/770962df89cc8c39a3d3d7296d9e2bc0f02b1ea2.png",
+    "linkedinUrl": "https://www.linkedin.com/company/82286398",
+    "twitterUrl": "https://twitter.com/aiprise",
+    "githubUrl": "https://github.com/AiPrise",
+    "crunchbaseUrl": "https://www.crunchbase.com/organization/aiprise",
+    "openJobsCount": 27,
+    "founders": [
+      {
+        "name": "Chaitanya Sarda",
+        "title": "Founder/CEO",
+        "linkedinUrl": "http://www.linkedin.com/in/chaitanyasarda",
+        "twitterUrl": "https://x.com/sardachaitanya"
+      },
+      {
+        "name": "Rushabh Shah",
+        "title": "Founder/Co-CEO",
+        "linkedinUrl": "https://www.linkedin.com/in/rushabh-shah-b7197198/",
+        "twitterUrl": null
+      }
+    ],
+    "founderNames": [
+      "Chaitanya Sarda",
+      "Rushabh Shah"
+    ],
+    "founderLinkedIns": [
+      "http://www.linkedin.com/in/chaitanyasarda",
+      "https://www.linkedin.com/in/rushabh-shah-b7197198/"
+    ],
+    "launchedAt": "2022-06-30T18:41:45.000Z",
+    "scrapedAt": "2026-12-02T14:49:47.005Z"
+  },
+  {
+    "companyId": "26880",
+    "name": "Airhart Aeronautics",
+    "slug": "airhart-aeronautics",
+    "ycUrl": "https://www.ycombinator.com/companies/airhart-aeronautics",
+    "website": "https://www.airhartaero.com/",
+    "oneLiner": "Airplanes anyone can fly",
+    "longDescription": "Airhart is making airplanes anyone can fly. Our semi-autonomous tech will enable 10x more people to fly their own planes and make flying to Tahoe as easy as driving to the grocery store",
+    "batch": "Summer 2022",
+    "status": "Active",
+    "stage": "Growth",
+    "teamSize": 9,
+    "yearFounded": 2022,
+    "industry": "Industrials",
+    "subindustry": "Industrials -> Aviation and Space",
+    "industries": [
+      "Industrials",
+      "Aviation and Space"
+    ],
+    "tags": [
+      "Airplanes",
+      "Aerospace"
+    ],
+    "location": "Los Angeles, CA, USA",
+    "regions": [
+      "United States of America",
+      "America / Canada",
+      "Remote",
+      "Partly Remote"
+    ],
+    "isHiring": true,
+    "topCompany": false,
+    "nonprofit": false,
+    "logoUrl": "https://bookface-images.s3.amazonaws.com/small_logos/8754b2c358df7ab9263e0a74ddf008cb7c8cee4d.png",
+    "linkedinUrl": "https://www.linkedin.com/company/airhart-aeronautics/",
+    "twitterUrl": null,
+    "githubUrl": null,
+    "crunchbaseUrl": null,
+    "openJobsCount": 3,
+    "founders": [
+      {
+        "name": "Nikita Ermoshkin",
+        "title": "Founder",
+        "linkedinUrl": "https://www.linkedin.com/in/nikita-ermoshkin-0727357b/",
+        "twitterUrl": null
+      }
+    ],
+    "founderNames": [
+      "Nikita Ermoshkin"
+    ],
+    "founderLinkedIns": [
+      "https://www.linkedin.com/in/nikita-ermoshkin-0727357b/"
+    ],
+    "launchedAt": "2022-07-22T20:47:05.000Z",
+    "scrapedAt": "2026-12-02T14:49:47.005Z"
+  },
+  {
+    "companyId": "26120",
+    "name": "AirMyne",
+    "slug": "airmyne",
+    "ycUrl": "https://www.ycombinator.com/companies/airmyne",
+    "website": "http://www.airmyne.com",
+    "oneLiner": "Building systems to remove carbon dioxide from air at industrial scale",
+    "longDescription": "AirMyne is building machines to capture & remove carbon dioxide from ambient atmospheric air so it can be utilized or sequestered downstream. Our team is based in Berkeley, CA.",
+    "batch": "Winter 2022",
+    "status": "Active",
+    "stage": "Early",
+    "teamSize": 11,
+    "yearFounded": 2022,
+    "industry": "Industrials",
+    "subindustry": "Industrials -> Climate",
+    "industries": [
+      "Industrials",
+      "Climate"
+    ],
+    "tags": [
+      "Carbon Capture and Removal",
+      "Hard Tech",
+      "Hardware",
+      "Climate"
+    ],
+    "location": "San Francisco, CA, USA",
+    "regions": [
+      "United States of America",
+      "America / Canada",
+      "Remote",
+      "Partly Remote"
+    ],
+    "isHiring": true,
+    "topCompany": false,
+    "nonprofit": false,
+    "logoUrl": "https://bookface-images.s3.amazonaws.com/small_logos/41288cd5105aae41d1cae37fa2544b168a76b040.png",
+    "linkedinUrl": "https://www.linkedin.com/company/77735406",
+    "twitterUrl": "https://twitter.com/AirMyneCO2/",
+    "githubUrl": null,
+    "crunchbaseUrl": null,
+    "openJobsCount": 1,
+    "founders": [
+      {
+        "name": "Mark Cyffka",
+        "title": "Founder",
+        "linkedinUrl": "https://www.linkedin.com/in/markcyffka/",
+        "twitterUrl": null
+      },
+      {
+        "name": "Sudip Mukhopadhyay",
+        "title": "Founder",
+        "linkedinUrl": "https://www.linkedin.com/in/sudip/",
+        "twitterUrl": null
+      }
+    ],
+    "founderNames": [
+      "Mark Cyffka",
+      "Sudip Mukhopadhyay"
+    ],
+    "founderLinkedIns": [
+      "https://www.linkedin.com/in/markcyffka/",
+      "https://www.linkedin.com/in/sudip/"
+    ],
+    "launchedAt": "2022-02-24T19:06:40.000Z",
+    "scrapedAt": "2026-12-02T14:49:47.005Z"
+  },
+  {
+    "companyId": "13316",
+    "name": "AIOS",
+    "slug": "aios",
+    "ycUrl": "https://www.ycombinator.com/companies/aios",
+    "website": "https://aiosmedical.notion.site/",
+    "oneLiner": "The world’s first full-stack AI doctor",
+    "longDescription": "AIOS is building the world’s first full-stack AI doctor.\r\n\r\nWe’re at $450M ARR, growing from $7M/yr in April 2025. We’re faithfully serving 200k/mo patients via Bolt Pharmacy, our main UK brand. We’ve just launched Bolt Med, our international brand. We’re profitable.\r\n\r\nOur strategy exists at the intersection of two strong theses:\r\n1. The AI doctor that wins will get to escape velocity using GLP-1s, the fastest growing consumer product in history.\r\n2. The $2T European healthcare market is overlooked by the most talented builders.\r\n\r\nOur master plan:\r\n\r\nStep 0 → $100M/yr by end of 2025: We went from $10M to $100M in 6 months serving the UK GLP-1 market.\r\nStep 1 → $1B ARR by end of 2026: Since April 2025 we've grown from 3k to 200k UK active GLP-1 patients. We’ll continue this growth curve to hit $1B ARR.\r\nStep 2 → $10B ARR by end of 2028: Blitzscale Europe. We’ll be Europe’s largest GLP-1 provider.\r\nStep 3 → $100B/yr by end of 2030: Get regulatory approval across Europe for our Full Autonomous Prescribing (FAP) system. Win contracts at scale with European payers to mass replace human labor. We’ll be the dominant full-stack AI doctor in Europe.\r\nStep 4 → $1T/yr by end of 2035: With one line of code and zero human time, you can use AIOS to treat any patient globally with any medication.\r\n\r\nIn so doing, we’ll become the world’s first trillion-dollar healthcare company.\r\n\r\nWe’re a young, founder-led company. This is still Day 1 and all our work is ahead of us.",
+    "batch": "Winter 2020",
+    "status": "Active",
+    "stage": "Early",
+    "teamSize": 100,
+    "yearFounded": 2021,
+    "industry": "Healthcare",
+    "subindustry": "Healthcare -> Consumer Health and Wellness",
+    "industries": [
+      "Healthcare",
+      "Consumer Health and Wellness"
+    ],
+    "tags": [
+      "Consumer Health Services",
+      "Health Tech",
+      "Healthcare",
+      "Telemedicine"
+    ],
+    "location": "San Francisco, CA, USA; Remote",
+    "regions": [
+      "United States of America",
+      "America / Canada",
+      "Remote",
+      "Fully Remote"
+    ],
+    "isHiring": true,
+    "topCompany": false,
+    "nonprofit": false,
+    "logoUrl": "https://bookface-images.s3.amazonaws.com/small_logos/cfb824386407fa381280f092e5c71273c90efe4e.png",
+    "linkedinUrl": "https://www.linkedin.com/company/aios-tech/",
+    "twitterUrl": null,
+    "githubUrl": null,
+    "crunchbaseUrl": null,
+    "openJobsCount": 21,
+    "founders": [
+      {
+        "name": "Richie Cartwright",
+        "title": "Founder",
+        "linkedinUrl": "https://www.linkedin.com/in/richard-cartwright",
+        "twitterUrl": "https://twitter.com/rich_cartwright"
+      }
+    ],
+    "founderNames": [
+      "Richie Cartwright"
+    ],
+    "founderLinkedIns": [
+      "https://www.linkedin.com/in/richard-cartwright"
+    ],
+    "launchedAt": "2020-01-22T07:41:28.000Z",
+    "scrapedAt": "2026-12-02T14:49:47.005Z"
+  },
+  {
+    "companyId": "1294",
+    "name": "Scale AI",
+    "slug": "scale-ai",
+    "ycUrl": "https://www.ycombinator.com/companies/scale-ai",
+    "website": "http://scale.com",
+    "oneLiner": "Data-centric infrastructure to accelerate the development of AI",
+    "longDescription": "Scale accelerates the development of AI within organizations of any size to deliver critical business insights and operational efficiency. Its data-centric infrastructure platform leverages RLHF (Reinforced Learning with Human Feedback) to help organizations build the strongest AI models that supercharge their business, with customers across industries including Meta, Microsoft, U.S. Army, DoD’s Defense Innovation Unit, Open AI, General Motors, Toyota Research Institute, Brex, Instacart and Flexport.",
+    "batch": "Summer 2016",
+    "status": "Active",
+    "stage": "Growth",
+    "teamSize": 500,
+    "yearFounded": 2016,
+    "industry": "B2B",
+    "subindustry": "B2B -> Engineering, Product and Design",
+    "industries": [
+      "B2B",
+      "Engineering, Product and Design"
+    ],
+    "tags": [
+      "Machine Learning",
+      "AI"
+    ],
+    "location": "San Francisco, CA, USA",
+    "regions": [
+      "United States of America",
+      "America / Canada",
+      "Remote",
+      "Partly Remote"
+    ],
+    "isHiring": true,
+    "topCompany": true,
+    "nonprofit": false,
+    "logoUrl": "https://bookface-images.s3.amazonaws.com/small_logos/8c45a78eb56f4a95e41a3a77960b00fdfb4cd918.png",
+    "linkedinUrl": "https://www.linkedin.com/company/scaleai/",
+    "twitterUrl": "https://twitter.com/scale_AI",
+    "githubUrl": "https://github.com/scaleapi",
+    "crunchbaseUrl": "https://www.crunchbase.com/organization/scale-2",
+    "openJobsCount": 6,
+    "founders": [
+      {
+        "name": "Alexandr Wang",
+        "title": "Founder/CEO",
+        "linkedinUrl": "https://www.linkedin.com/in/alexandrwang",
+        "twitterUrl": null
+      }
+    ],
+    "founderNames": [
+      "Alexandr Wang"
+    ],
+    "founderLinkedIns": [
+      "https://www.linkedin.com/in/alexandrwang"
+    ],
+    "launchedAt": "2016-04-28T04:20:15.000Z",
+    "scrapedAt": "2026-12-02T14:49:47.005Z"
+  },
+  {
+    "companyId": "34695",
+    "name": "Adalat AI",
+    "slug": "adalat-ai",
+    "ycUrl": "https://www.ycombinator.com/companies/adalat-ai",
+    "website": "https://adalat.ai/",
+    "oneLiner": "AI OS transforming courts, accelerating justice",
+    "longDescription": null,
+    "batch": "Fall 2026",
+    "status": "Active",
+    "stage": "Early",
+    "teamSize": 80,
+    "yearFounded": 2023,
+    "industry": "Government",
+    "subindustry": "Government",
+    "industries": [
+      "Government"
+    ],
+    "tags": [
+      "GovTech",
+      "Nonprofit",
+      "Legal",
+      "NLP",
+      "AI"
+    ],
+    "location": "Bengaluru, KA, India; Remote",
+    "regions": [
+      "India",
+      "South Asia",
+      "Remote",
+      "Fully Remote"
+    ],
+    "isHiring": true,
+    "topCompany": false,
+    "nonprofit": false,
+    "logoUrl": "https://bookface-images.s3.amazonaws.com/small_logos/254631818b4716658c7ec0681d562a9e3ac23b48.png",
+    "linkedinUrl": "https://in.linkedin.com/company/adalat-in",
+    "twitterUrl": "https://x.com/Adalat_AI",
+    "githubUrl": null,
+    "crunchbaseUrl": null,
+    "openJobsCount": 11,
+    "founders": [
+      {
+        "name": "Utkarsh Saxena",
+        "title": "Founder/CEO",
+        "linkedinUrl": "https://linkedin.com/in/utkarsh-saxena-2048636a",
+        "twitterUrl": "https://x.com/utkarsh__saxena?s=11"
+      },
+      {
+        "name": "Arghya Bhattacharya",
+        "title": "Founder/CTO",
+        "linkedinUrl": "https://www.linkedin.com/in/arghya-bhattacharya/",
+        "twitterUrl": "https://x.com/orgho12"
+      }
+    ],
+    "founderNames": [
+      "Utkarsh Saxena",
+      "Arghya Bhattacharya"
+    ],
+    "founderLinkedIns": [
+      "https://linkedin.com/in/utkarsh-saxena-2048636a",
+      "https://www.linkedin.com/in/arghya-bhattacharya/"
+    ],
+    "launchedAt": "2026-11-06T02:29:12.000Z",
+    "scrapedAt": "2026-12-02T14:49:47.005Z"
+  },
+  {
+    "companyId": "33019",
+    "name": "Agnost AI",
+    "slug": "agnost-ai",
+    "ycUrl": "https://www.ycombinator.com/companies/agnost-ai",
+    "website": "https://agnost.ai",
+    "oneLiner": "We find where AI agents fail, then train better models to run them",
+    "longDescription": "Agnost AI monitors AI agents in production: chat agents, voice agents, copilots and MCP servers.\r\n\r\nIt reads every conversation and OpenTelemetry trace, groups them by user and session, and catches what dashboards miss: wrong answers that look like success, frustrated users, broken tool calls.\r\n\r\nTeams write evals/checks in plain language; Agnost judges every production conversation and alerts in Slack. When something fails, Auto Improve opens a pull request with a fix tested against past runs. Works with all agents framework.\r\n\r\nFor high-volume workflows, we also fine-tune specialized models on a customer's own traces.",
+    "batch": "Summer 2026",
+    "status": "Active",
+    "stage": "Early",
+    "teamSize": 2,
+    "yearFounded": 2025,
+    "industry": "B2B",
+    "subindustry": "B2B -> Analytics",
+    "industries": [
+      "B2B",
+      "Analytics"
+    ],
+    "tags": [
+      "Developer Tools",
+      "Machine Learning",
+      "Analytics",
+      "Monitoring",
+      "AI"
+    ],
+    "location": "San Francisco, CA, USA",
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "isHiring": true,
+    "topCompany": false,
+    "nonprofit": false,
+    "logoUrl": "https://bookface-images.s3.amazonaws.com/small_logos/e1595f92ea75b1f367addedb5703852b1c7efded.png",
+    "linkedinUrl": "https://linkedin.com/company/agnostai",
+    "twitterUrl": "https://x.com/agnostai",
+    "githubUrl": "https://github.com/AgnostAI/",
+    "crunchbaseUrl": null,
+    "openJobsCount": 1,
+    "founders": [
+      {
+        "name": "Shubham Palriwala",
+        "title": "Founder/CEO",
+        "linkedinUrl": "https://www.linkedin.com/in/shubhampalriwala/",
+        "twitterUrl": "https://x.com/ShubhamInTech"
+      },
+      {
+        "name": "Parth Ajmera",
+        "title": "Founder/CTO",
+        "linkedinUrl": "https://www.linkedin.com/in/parthajmera/",
+        "twitterUrl": "https://x.com/prrthh132"
+      }
+    ],
+    "founderNames": [
+      "Shubham Palriwala",
+      "Parth Ajmera"
+    ],
+    "founderLinkedIns": [
+      "https://www.linkedin.com/in/shubhampalriwala/",
+      "https://www.linkedin.com/in/parthajmera/"
+    ],
+    "launchedAt": "2026-07-08T03:29:35.000Z",
+    "scrapedAt": "2026-12-02T14:49:47.005Z"
+  },
+  {
+    "companyId": "31187",
+    "name": "Fenrock AI",
+    "slug": "fenrock-ai",
+    "ycUrl": "https://www.ycombinator.com/companies/fenrock-ai",
+    "website": "https://fenrock.ai/",
+    "oneLiner": "AI agents for banks",
+    "longDescription": "We're building the Legora for traditional financial services, working closely with US bank CEOs to transform their businesses.",
+    "batch": "Winter 2026",
+    "status": "Active",
+    "stage": "Early",
+    "teamSize": 2,
+    "yearFounded": 2026,
+    "industry": "Fintech",
+    "subindustry": "Fintech -> Banking and Exchange",
+    "industries": [
+      "Fintech",
+      "Banking and Exchange"
+    ],
+    "tags": [
+      "Fintech",
+      "AI"
+    ],
+    "location": "San Francisco, CA, USA",
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "isHiring": true,
+    "topCompany": false,
+    "nonprofit": false,
+    "logoUrl": "https://bookface-images.s3.amazonaws.com/small_logos/49628c649d0cbcd7910ecb380ad944b7613d8242.png",
+    "linkedinUrl": "https://www.linkedin.com/company/fenrock-ai",
+    "twitterUrl": "https://x.com/FenrockAI",
+    "githubUrl": null,
+    "crunchbaseUrl": null,
+    "openJobsCount": 2,
+    "founders": [
+      {
+        "name": "Charu Sharma",
+        "title": "Founder/CEO",
+        "linkedinUrl": "https://www.linkedin.com/in/charusharma1/",
+        "twitterUrl": "https://x.com/charu1603"
+      },
+      {
+        "name": "Michael M",
+        "title": "Founder/CTO",
+        "linkedinUrl": "https://www.linkedin.com/in/fiveseventyeleven/",
+        "twitterUrl": null
+      }
+    ],
+    "founderNames": [
+      "Charu Sharma",
+      "Michael M"
+    ],
+    "founderLinkedIns": [
+      "https://www.linkedin.com/in/charusharma1/",
+      "https://www.linkedin.com/in/fiveseventyeleven/"
+    ],
+    "launchedAt": "2026-01-26T05:51:44.000Z",
+    "scrapedAt": "2026-12-02T14:49:47.005Z"
+  },
+  {
+    "companyId": "30938",
+    "name": "Imagine AI",
+    "slug": "imagine-ai",
+    "ycUrl": "https://www.ycombinator.com/companies/imagine-ai",
+    "website": "https://useimagine.ai",
+    "oneLiner": "We reverse engineer B2B growth, starting with LinkedIn.",
+    "longDescription": "Imagine AI is a research and software company reverse engineering modern B2B growth, starting with LinkedIn.\r\n\r\nAs companies get more automated, more of B2B growth will happen between agents, and the companies that connect will compound each other's output. We're building the connective layer between them. We start with content because it's still the fastest way to build B2B relationships at scale.\r\n\r\nToday our content agent decides what your team should post based on data from 1M+ people (who posts what, who engages, where they work and how they're connected). It drafts the posts and graphics, schedules them for your execs and company page, and maps engagement back to your pipeline.\r\n\r\nRippling, MarqVision, Slash, Corgi and Fondo use Imagine AI. Customers have generated $40M in revenue, 100M impressions and 14,341 MQLs.\r\n\r\nFree public benchmark of how 1,000+ B2B companies and their execs perform on LinkedIn: https://benchmark.useimagine.ai",
+    "batch": "Fall 2025",
+    "status": "Active",
+    "stage": "Early",
+    "teamSize": 5,
+    "yearFounded": 2025,
+    "industry": "B2B",
+    "subindustry": "B2B -> Sales",
+    "industries": [
+      "B2B",
+      "Sales"
+    ],
+    "tags": [
+      "B2B",
+      "Sales",
+      "Marketing",
+      "AI"
+    ],
+    "location": "San Francisco, CA, USA",
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "isHiring": true,
+    "topCompany": false,
+    "nonprofit": false,
+    "logoUrl": "https://bookface-images.s3.amazonaws.com/small_logos/970910171a94d4462949dcdc9bf32a46422e39bc.png",
+    "linkedinUrl": "https://www.linkedin.com/company/ai-imagine",
+    "twitterUrl": "https://x.com/imagineagi",
+    "githubUrl": null,
+    "crunchbaseUrl": null,
+    "openJobsCount": 1,
+    "founders": [
+      {
+        "name": "Sky Yang",
+        "title": "Founder/CEO",
+        "linkedinUrl": "https://www.linkedin.com/in/skyyang/",
+        "twitterUrl": "https://x.com/skygodkingdom"
+      },
+      {
+        "name": "Neo Lee",
+        "title": "Co-founder",
+        "linkedinUrl": "https://www.linkedin.com/in/neo-lky",
+        "twitterUrl": "https://x.com/neo_lky"
+      }
+    ],
+    "founderNames": [
+      "Sky Yang",
+      "Neo Lee"
+    ],
+    "founderLinkedIns": [
+      "https://www.linkedin.com/in/skyyang/",
+      "https://www.linkedin.com/in/neo-lky"
+    ],
+    "launchedAt": "2025-09-12T16:41:49.000Z",
+    "scrapedAt": "2026-12-02T14:49:47.005Z"
+  },
+  {
+    "companyId": "30895",
+    "name": "Allus AI",
+    "slug": "allus-ai",
+    "ycUrl": "https://www.ycombinator.com/companies/allus-ai",
+    "website": "https://allus.ai",
+    "oneLiner": "Transforming manufacturing with our next-gen Vision Foundation Model",
+    "longDescription": "Allus builds next-gen vision foundation models that bring real intelligence to manufacturing. Enabling factories to see, understand, and improve production in real time.",
+    "batch": "Fall 2025",
+    "status": "Active",
+    "stage": "Early",
+    "teamSize": 6,
+    "yearFounded": 2025,
+    "industry": "Industrials",
+    "subindustry": "Industrials -> Manufacturing and Robotics",
+    "industries": [
+      "Industrials",
+      "Manufacturing and Robotics"
+    ],
+    "tags": [
+      "Machine Learning",
+      "SaaS",
+      "Computer Vision",
+      "Manufacturing",
+      "AI"
+    ],
+    "location": "Atlanta, GA, USA",
+    "regions": [
+      "United States of America",
+      "America / Canada",
+      "Remote",
+      "Partly Remote"
+    ],
+    "isHiring": true,
+    "topCompany": false,
+    "nonprofit": false,
+    "logoUrl": "https://bookface-images.s3.amazonaws.com/small_logos/e556d72ba8162e6d77731f52ccea802c98b54fa3.png",
+    "linkedinUrl": "https://www.linkedin.com/company/allus-ai/",
+    "twitterUrl": "https://x.com/allus_ai",
+    "githubUrl": null,
+    "crunchbaseUrl": null,
+    "openJobsCount": 1,
+    "founders": [
+      {
+        "name": "Kai Cui",
+        "title": "Founder/CEO",
+        "linkedinUrl": "https://linkedin.com/in/kaixiang-cui",
+        "twitterUrl": null
+      },
+      {
+        "name": "Zhisen An",
+        "title": "Founder/COO",
+        "linkedinUrl": "https://www.linkedin.com/in/zhisenan/",
+        "twitterUrl": null
+      },
+      {
+        "name": "Shijie Wang",
+        "title": "Founder/CTO",
+        "linkedinUrl": "https://www.linkedin.com/in/shijiew/",
+        "twitterUrl": null
+      }
+    ],
+    "founderNames": [
+      "Kai Cui",
+      "Zhisen An",
+      "Shijie Wang"
+    ],
+    "founderLinkedIns": [
+      "https://linkedin.com/in/kaixiang-cui",
+      "https://www.linkedin.com/in/zhisenan/",
+      "https://www.linkedin.com/in/shijiew/"
+    ],
+    "launchedAt": "2025-10-22T04:53:40.000Z",
+    "scrapedAt": "2026-12-02T14:49:47.005Z"
+  },
+  {
+    "companyId": "30894",
+    "name": "Unsiloed AI",
+    "slug": "unsiloed-ai",
+    "ycUrl": "https://www.ycombinator.com/companies/unsiloed-ai",
+    "website": "https://www.unsiloed.ai/",
+    "oneLiner": "API for parsing multimodal unstructured data",
+    "longDescription": "AI teams spend 6+ months building document workflows, yet fewer than 10% ever reach production. Generic LLM parsers and OCR collapse on multimodal documents with text, tables, images, and charts. Poor parsing and suboptimal chunking cripple RAG pipelines and downstream automation. Unsiloed AI has built state-of-the-art vision models which serves as the infrastructure layer for turning unstructured data into structured, queryable, and LLM-ready assets.\r\n\r\nOur APIs are already parsing hundreds of thousands of documents for startups and NASDAQ-listed enterprises, powering vertical AI solutions across industries. On public benchmarks, Unsiloed AI consistently outperforms solutions from LlamaIndex, Gemini, Mistral, and Unstructured.io among others.",
+    "batch": "Fall 2025",
+    "status": "Active",
+    "stage": "Early",
+    "teamSize": 7,
+    "yearFounded": 2025,
+    "industry": "B2B",
+    "subindustry": "B2B",
+    "industries": [
+      "B2B"
+    ],
+    "tags": [
+      "B2B",
+      "Infrastructure",
+      "AI",
+      "APIs"
+    ],
+    "location": "San Francisco, CA, USA",
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "isHiring": true,
+    "topCompany": false,
+    "nonprofit": false,
+    "logoUrl": "https://bookface-images.s3.amazonaws.com/small_logos/f9f85fd135a735334483a66e34f7d25f1c8f535c.png",
+    "linkedinUrl": "https://www.linkedin.com/company/unsiloed-ai",
+    "twitterUrl": "https://x.com/UnsiloedHQ",
+    "githubUrl": null,
+    "crunchbaseUrl": "https://www.crunchbase.com/organization/unsiloed-ai",
+    "openJobsCount": 3,
+    "founders": [
+      {
+        "name": "Aman Mishra",
+        "title": "Founder/CEO",
+        "linkedinUrl": "https://www.linkedin.com/in/aman005/",
+        "twitterUrl": "https://x.com/__Aman_Mishra"
+      },
+      {
+        "name": "Adnan Abbas",
+        "title": "Founder/CTO",
+        "linkedinUrl": "https://www.linkedin.com/in/adnan-abbas-903b711a2",
+        "twitterUrl": null
+      }
+    ],
+    "founderNames": [
+      "Aman Mishra",
+      "Adnan Abbas"
+    ],
+    "founderLinkedIns": [
+      "https://www.linkedin.com/in/aman005/",
+      "https://www.linkedin.com/in/adnan-abbas-903b711a2"
+    ],
+    "launchedAt": "2025-09-29T04:18:23.000Z",
+    "scrapedAt": "2026-12-02T14:49:47.005Z"
+  },
+  {
+    "companyId": "30853",
+    "name": "Bolna AI",
+    "slug": "bolna-ai",
+    "ycUrl": "https://www.ycombinator.com/companies/bolna-ai",
+    "website": "https://bolna.ai",
+    "oneLiner": "Voice AI to enable India's next billion",
+    "longDescription": "Bolna handles the complexity of voice infra, so enterprises can automate calls faster, better, and cheaper, at scale\r\n\r\nBolna is a Voice AI Orchestration platform purpose-built for Indian enterprises.\r\nBusinesses in India run tens of thousands of calls every day - across sales, support, collections, recruitment, and more. Bolna gives them the power to build and deploy Voice AI Agents directly from their transcripts and FAQs, so they can start automating calls immediately.\r\n\r\nWith Bolna, enterprises get:\r\n\r\n1. Full control over agent intelligence, tone, and workflows\r\n2. Cost efficiency at scale with smart routing across providers and price points\r\n3. Enterprise-grade performance on latency, interruptions, multi-language, and multi-accent understanding",
+    "batch": "Fall 2025",
+    "status": "Active",
+    "stage": "Early",
+    "teamSize": 21,
+    "yearFounded": null,
+    "industry": "B2B",
+    "subindustry": "B2B",
+    "industries": [
+      "B2B"
+    ],
+    "tags": [
+      "B2B",
+      "Infrastructure",
+      "AI",
+      "Conversational AI"
+    ],
+    "location": "Bengaluru, KA, India",
+    "regions": [
+      "India",
+      "South Asia",
+      "Remote",
+      "Partly Remote"
+    ],
+    "isHiring": true,
+    "topCompany": false,
+    "nonprofit": false,
+    "logoUrl": "https://bookface-images.s3.amazonaws.com/small_logos/0b089abe00badc05c8bba9c5210bd4a34f636170.png",
+    "linkedinUrl": "https://www.linkedin.com/company/bolna-ai/",
+    "twitterUrl": "https://x.com/bolna_dev",
+    "githubUrl": "https://github.com/bolna-ai/bolna",
+    "crunchbaseUrl": "https://www.crunchbase.com/organization/whismurwave-inc",
+    "openJobsCount": 0,
+    "founders": [
+      {
+        "name": "Maitreya Wagh",
+        "title": "Founder/CEO",
+        "linkedinUrl": "https://www.linkedin.com/in/maitreya-wagh/",
+        "twitterUrl": "https://x.com/maitreya_wagh"
+      },
+      {
+        "name": "Prateek Sachan",
+        "title": "Founder/CTO",
+        "linkedinUrl": "https://linkedin.com/in/prateek-sachan",
+        "twitterUrl": "https://x.com/xan_ps"
+      }
+    ],
+    "founderNames": [
+      "Maitreya Wagh",
+      "Prateek Sachan"
+    ],
+    "founderLinkedIns": [
+      "https://www.linkedin.com/in/maitreya-wagh/",
+      "https://linkedin.com/in/prateek-sachan"
+    ],
+    "launchedAt": "2025-09-26T15:23:47.000Z",
+    "scrapedAt": "2026-12-02T14:49:47.005Z"
+  },
+  {
+    "companyId": "30845",
+    "name": "Structured AI",
+    "slug": "structured-ai",
+    "ycUrl": "https://www.ycombinator.com/companies/structured-ai",
+    "website": "https://www.getstructured.ai/",
+    "oneLiner": "The AI drawing review platform for architects and engineers.",
+    "longDescription": "Structured AI is the most advanced AI-powered QA/QC platform for drawing packages, working across both PDF drawings and native Revit models. Architects and engineers use our platform to make every drawing set leave the office with certainty. \r\n\r\nOur AI agents learn your firm's standards, apply the relevant codes, and read every page of a set, then return a clear list of what's wrong, where it sits, and how to fix it. Run compliance reviews across thousands of pages in minutes, chat with your drawings for sourced answers, build custom checks in plain English, compare versions, overlay disciplines, and close out comments - all within a single platform, with a full audit trail on every finding.\r\n\r\nFor decades, the last line of defense on a drawing set has been a red pen at the end of a deadline week. But buildings have outgrown the red pen. A modern set runs thousands of drawings, and the errors hiding between them threaten quality and safety, not just cost. What manual review misses resurfaces as RFIs, change orders, and field rework, paid for in time, margin, and reputation.\r\n\r\nStructured AI catches those errors before they leave the office, capturing the judgment of your best reviewer once and applying it everywhere.\r\n\r\nBetter drawings build a better world. #GetStructured",
+    "batch": "Fall 2025",
+    "status": "Active",
+    "stage": "Early",
+    "teamSize": 11,
+    "yearFounded": 2025,
+    "industry": "Real Estate and Construction",
+    "subindustry": "Real Estate and Construction -> Construction",
+    "industries": [
+      "Real Estate and Construction",
+      "Construction"
+    ],
+    "tags": [
+      "Computer Vision",
+      "Construction",
+      "Architecture",
+      "AI"
+    ],
+    "location": "New York City, NY, USA",
+    "regions": [
+      "United States of America",
+      "America / Canada"
+    ],
+    "isHiring": true,
+    "topCompany": false,
+    "nonprofit": false,
+    "logoUrl": "https://bookface-images.s3.amazonaws.com/small_logos/7b994637fa890bb7d41d69d022b3d15f6e4f3e8c.png",
+    "linkedinUrl": "https://www.linkedin.com/company/getstructured-ai/",
+    "twitterUrl": "https://x.com/getstructuredai",
+    "githubUrl": null,
+    "crunchbaseUrl": "https://www.crunchbase.com/organization/structured-ai",
+    "openJobsCount": 4,
+    "founders": [
+      {
+        "name": "Raymond Zhao",
+        "title": "Founder/CEO",
+        "linkedinUrl": "https://www.linkedin.com/in/raymondz1/",
+        "twitterUrl": "https://x.com/stingrayzz22"
+      },
+      {
+        "name": "Issy Greenslade",
+        "title": "Founder/COO",
+        "linkedinUrl": "https://www.linkedin.com/in/isabelgreenslade/",
+        "twitterUrl": "https://x.com/Green181024"
+      },
+      {
+        "name": "Brandon Abreu Smith",
+        "title": "Founder/CTO",
+        "linkedinUrl": "https://www.linkedin.com/in/brandon-abreu-smith/",
+        "twitterUrl": "https://x.com/brandonstarxel"
+      }
+    ],
+    "founderNames": [
+      "Raymond Zhao",
+      "Issy Greenslade",
+      "Brandon Abreu Smith"
+    ],
+    "founderLinkedIns": [
+      "https://www.linkedin.com/in/raymondz1/",
+      "https://www.linkedin.com/in/isabelgreenslade/",
+      "https://www.linkedin.com/in/brandon-abreu-smith/"
+    ],
+    "launchedAt": "2025-09-30T06:06:46.000Z",
+    "scrapedAt": "2026-12-02T14:49:47.005Z"
+  }
+]

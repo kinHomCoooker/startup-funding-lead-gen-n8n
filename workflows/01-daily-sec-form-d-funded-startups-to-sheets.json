@@ -1,0 +1,140 @@
+{
+  "name": "Daily SEC Form D Funded US Startups → Google Sheets (Exclude VC Funds)",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Daily SEC Form D Startup Funding Pipeline\n\n**What it does:**\n1. Runs every weekday morning at 08:00\n2. Pulls newly filed US **SEC Form D** equity raises via `kidmankin/sec-edgar-funding-scraper`\n3. Automatically sets `excludeFunds: true` to strip out VC/PE/hedge funds and keep **real operating startups**\n4. Formats amount raised, executive/CEO names, phone, and state\n5. Appends clean leads directly to Google Sheets\n\n**Setup (2 minutes):**\n- In **Fetch SEC Form D Filings**, replace `YOUR_APIFY_API_TOKEN` with your Apify Personal API Token (free Apify accounts include $5/mo credit = ~2,500 filings/mo).\n- In **Append to Google Sheets**, connect your Google Sheets credential and select your spreadsheet.",
+        "height": 340,
+        "width": 440,
+        "color": 4
+      },
+      "id": "note-sec-setup",
+      "name": "Setup Guide",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [160, 40]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 8 * * 1-5"
+            }
+          ]
+        }
+      },
+      "id": "trigger-daily-sec",
+      "name": "Weekday 8 AM Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [220, 440]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/kidmankin~sec-edgar-funding-scraper/run-sync-get-dataset-items",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "token",
+              "value": "={{ $env.APIFY_API_TOKEN || 'YOUR_APIFY_API_TOKEN' }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"daysBack\": 2,\n  \"excludeFunds\": true,\n  \"industries\": [\"Technology\"],\n  \"minOfferingAmount\": 500000,\n  \"maxFilings\": 50\n}",
+        "options": {
+          "timeout": 120000
+        }
+      },
+      "id": "http-sec-edgar",
+      "name": "Fetch SEC Form D Filings",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [480, 440]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Normalize SEC Form D filings into outreach-ready spreadsheet rows\nreturn items.map(({ json }) => {\n  const offering = Number(json.totalOfferingAmount || 0);\n  const sold = Number(json.totalAmountSold || 0);\n  const execs = Array.isArray(json.executives)\n    ? json.executives.map(e => typeof e === 'string' ? e : [e.name, e.clarification || e.relationships?.join('/')].filter(Boolean).join(' - ')).join('; ')\n    : (Array.isArray(json.executiveNames) ? json.executiveNames.join('; ') : '');\n\n  const priority = offering >= 5000000 ? 'Tier 1 ($5M+)' : offering >= 1000000 ? 'Tier 2 ($1M-$5M)' : 'Tier 3 (<$1M)';\n\n  return {\n    json: {\n      filingDate: json.filingDate || '',\n      companyName: json.entityName || '',\n      industry: json.industryGroup || '',\n      state: json.state || '',\n      city: json.city || '',\n      phone: json.phone || '',\n      totalOfferingUsd: offering || null,\n      totalSoldUsd: sold || null,\n      investorsCount: json.totalInvestors ?? null,\n      priority,\n      executives: execs,\n      secFilingUrl: json.secFilingUrl || json.secXmlUrl || '',\n      cik: json.cik || ''\n    }\n  };\n});"
+      },
+      "id": "code-format-sec",
+      "name": "Format & Score Leads",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [740, 440]
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "YOUR_GOOGLE_SHEET_ID",
+          "mode": "id"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "SEC_Funded_Startups",
+          "mode": "name"
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {}
+        },
+        "options": {}
+      },
+      "id": "sheets-sec-append",
+      "name": "Append to Google Sheets",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [1000, 440]
+    }
+  ],
+  "connections": {
+    "Weekday 8 AM Trigger": {
+      "main": [
+        [
+          {
+            "node": "Fetch SEC Form D Filings",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Fetch SEC Form D Filings": {
+      "main": [
+        [
+          {
+            "node": "Format & Score Leads",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Format & Score Leads": {
+      "main": [
+        [
+          {
+            "node": "Append to Google Sheets",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "tags": [
+    { "name": "lead-generation" },
+    { "name": "sec-edgar" },
+    { "name": "apify" }
+  ]
+}

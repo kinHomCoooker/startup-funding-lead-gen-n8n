@@ -1,0 +1,195 @@
+{
+  "name": "Tech Hiring Buying-Signal Monitor (ATS + Welcome to the Jungle) → Slack",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## B2B Hiring Buying-Signal Monitor\n\n**Why track hiring?** When a target account opens roles like *Head of Sales*, *AI Engineer*, or *RevOps*, they actively have budget.\n\n**Two parallel feeds:**\n- **Target Account ATS Boards** (`kidmankin/ats-jobs-scraper`, $0.90/1K): Monitors Greenhouse, Ashby, and Lever boards directly via official JSON APIs.\n- **EU/US Tech Market Radar** (`kidmankin/welcome-to-the-jungle-jobs-scraper`, $1.20/1K): Tracks fresh roles with salary & remote metadata on Welcome to the Jungle.\n\n**Setup:** Add your `APIFY_API_TOKEN` and connect a Slack credential + channel.",
+        "height": 300,
+        "width": 460,
+        "color": 6
+      },
+      "id": "note-hiring-setup",
+      "name": "Workflow Notes",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [160, 40]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 9 * * 1-5"
+            }
+          ]
+        }
+      },
+      "id": "trigger-hiring-daily",
+      "name": "Weekday 9 AM Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [200, 440]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/kidmankin~ats-jobs-scraper/run-sync-get-dataset-items",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "token",
+              "value": "={{ $env.APIFY_API_TOKEN || 'YOUR_APIFY_API_TOKEN' }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"targets\": [\n    \"https://job-boards.greenhouse.io/anthropic\",\n    \"https://jobs.ashbyhq.com/linear\",\n    \"https://jobs.lever.co/palantir\"\n  ],\n  \"keywords\": [\"Sales\", \"Revenue\", \"AI\", \"Enterprise\"],\n  \"includeDescription\": false,\n  \"maxTotalJobs\": 30\n}",
+        "options": {
+          "timeout": 120000
+        }
+      },
+      "id": "http-ats-jobs",
+      "name": "Monitor ATS Boards (GH/Ashby/Lever)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [480, 340]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/kidmankin~welcome-to-the-jungle-jobs-scraper/run-sync-get-dataset-items",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "token",
+              "value": "={{ $env.APIFY_API_TOKEN || 'YOUR_APIFY_API_TOKEN' }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"queries\": [\"AI engineer\", \"account executive\"],\n  \"countries\": [\"FR\", \"GB\", \"DE\", \"US\"],\n  \"publishedWithinDays\": 3,\n  \"includeCompanyDescription\": false,\n  \"maxJobs\": 20\n}",
+        "options": {
+          "timeout": 120000
+        }
+      },
+      "id": "http-wttj-jobs",
+      "name": "Monitor EU/US Tech Roles (WTTJ)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [480, 540]
+    },
+    {
+      "parameters": {
+        "mode": "append"
+      },
+      "id": "merge-hiring-feeds",
+      "name": "Combine Hiring Feeds",
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3,
+      "position": [760, 440]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Build a compact Slack digest of top hiring buying signals\nconst lines = items.slice(0, 15).map(({ json }) => {\n  const source = json.ats ? json.ats.toUpperCase() : 'WTTJ';\n  const company = json.companyName || json.companySlug || 'Unknown';\n  const title = json.title || 'Open Role';\n  const loc = json.location || json.city || json.country || (json.isRemote ? 'Remote' : '');\n  const salary = json.salaryFormatted || json.compensation || '';\n  const url = json.jobUrl || '';\n  const meta = [loc, salary].filter(Boolean).join(' | ');\n  return `• *[${source}] ${company}* — <${url}|${title}>${meta ? ` (${meta})` : ''}`;\n});\n\nreturn [{\n  json: {\n    slackText: `*Daily Hiring Buying-Signal Digest (${items.length} roles matched)*\\n\\n` + (lines.join('\\n') || 'No new matching roles today.')\n  }\n}];"
+      },
+      "id": "code-format-slack",
+      "name": "Format Slack Digest",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [1000, 440]
+    },
+    {
+      "parameters": {
+        "select": "channel",
+        "channelId": {
+          "__rl": true,
+          "value": "YOUR_SLACK_CHANNEL_ID",
+          "mode": "id"
+        },
+        "text": "={{ $json.slackText }}",
+        "otherOptions": {}
+      },
+      "id": "slack-send-digest",
+      "name": "Post Digest to Slack",
+      "type": "n8n-nodes-base.slack",
+      "typeVersion": 2.2,
+      "position": [1260, 440]
+    }
+  ],
+  "connections": {
+    "Weekday 9 AM Trigger": {
+      "main": [
+        [
+          {
+            "node": "Monitor ATS Boards (GH/Ashby/Lever)",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Monitor EU/US Tech Roles (WTTJ)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Monitor ATS Boards (GH/Ashby/Lever)": {
+      "main": [
+        [
+          {
+            "node": "Combine Hiring Feeds",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Monitor EU/US Tech Roles (WTTJ)": {
+      "main": [
+        [
+          {
+            "node": "Combine Hiring Feeds",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Combine Hiring Feeds": {
+      "main": [
+        [
+          {
+            "node": "Format Slack Digest",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Format Slack Digest": {
+      "main": [
+        [
+          {
+            "node": "Post Digest to Slack",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "tags": [
+    { "name": "hiring-signals" },
+    { "name": "ats-jobs" },
+    { "name": "apify" }
+  ]
+}
