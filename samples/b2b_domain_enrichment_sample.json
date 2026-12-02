@@ -11,18 +11,12 @@
     "metaDescription": "Stripe is a financial services platform that helps all types of businesses accept payments, build flexible billing models, and manage money movement.",
     "language": "en-US",
     "logoUrl": "https://images.stripeassets.com/fzn2n1nzq965/1hgcBNd12BfT9VLgbId7By/01d91920114b124fb4cf6d448f9f06eb/favicon.svg",
-    "emails": [
-      "jane.diaz@stripe.com",
-      "u003esales@stripe.com"
-    ],
+    "emails": [],
     "salesEmails": [],
     "supportEmails": [],
     "pressEmails": [],
     "hrEmails": [],
-    "generalEmails": [
-      "jane.diaz@stripe.com",
-      "u003esales@stripe.com"
-    ],
+    "generalEmails": [],
     "phones": [],
     "linkedinUrl": "https://www.linkedin.com/company/stripe",
     "twitterUrl": "https://twitter.com/stripe",
@@ -90,7 +84,7 @@
       "Meta / Facebook",
       "Microsoft 365"
     ],
-    "scrapedAt": "2026-12-02T14:50:03.040Z"
+    "scrapedAt": "2026-12-02T15:12:24.195Z"
   },
   {
     "domain": "raycast.com",
@@ -166,207 +160,7 @@
       "Apple Business",
       "Google Workspace"
     ],
-    "scrapedAt": "2026-12-02T14:50:03.040Z"
-  },
-  {
-    "domain": "resend.com",
-    "website": "https://resend.com/",
-    "scrapeStatus": "ok",
-    "httpStatus": 200,
-    "error": null,
-    "pagesScanned": 3,
-    "companyName": "Resend",
-    "title": "Resend · Email for developers",
-    "metaDescription": "The best way to reach humans instead of spam folders. Deliver transactional and marketing emails at scale.",
-    "language": "en",
-    "logoUrl": "https://resend.com/static/logo-black-square.png",
-    "emails": [
-      "bu@resend.com",
-      "jonni@resend.com",
-      "support@resend.com",
-      "zeh@resend.com",
-      "zeno@resend.com",
-      "agotestsendfromyour.name@acme.comto",
-      "analasso@gmail.com",
-      "delivered@resend.dev",
-      "nowliam@figma.comopenedyour",
-      "onboarding@resend.dev",
-      "u003conboarding@resend.dev",
-      "works.delivereddelivered@resend.devsendhttp"
-    ],
-    "salesEmails": [],
-    "supportEmails": [
-      "support@resend.com"
-    ],
-    "pressEmails": [],
-    "hrEmails": [],
-    "generalEmails": [
-      "bu@resend.com",
-      "jonni@resend.com",
-      "zeh@resend.com",
-      "zeno@resend.com",
-      "agotestsendfromyour.name@acme.comto",
-      "analasso@gmail.com",
-      "delivered@resend.dev",
-      "nowliam@figma.comopenedyour",
-      "onboarding@resend.dev",
-      "u003conboarding@resend.dev",
-      "works.delivereddelivered@resend.devsendhttp"
-    ],
-    "phones": [],
-    "linkedinUrl": "https://www.linkedin.com/company/resend",
-    "twitterUrl": "https://x.com/resend",
-    "githubUrl": "https://github.com/resend",
-    "youtubeUrl": "https://www.youtube.com/@resendlabs",
-    "instagramUrl": null,
-    "facebookUrl": null,
-    "tiktokUrl": null,
-    "hasPricingPage": true,
-    "pricingUrl": "https://resend.com/pricing",
-    "careersUrl": "https://resend.com/careers",
-    "atsPlatform": null,
-    "atsBoardUrl": null,
-    "techStack": [
-      "Apple Business",
-      "Google Workspace",
-      "Linear",
-      "Next.js",
-      "Notion",
-      "PostHog",
-      "Stripe",
-      "Tailwind CSS",
-      "Vercel"
-    ],
-    "techStackByCategory": {
-      "payments": [
-        "Stripe"
-      ],
-      "productivity": [
-        "Apple Business",
-        "Linear",
-        "Notion"
-      ],
-      "email_infra": [
-        "Google Workspace"
-      ],
-      "framework": [
-        "Next.js",
-        "Tailwind CSS"
-      ],
-      "analytics": [
-        "PostHog"
-      ],
-      "cdn_hosting": [
-        "Vercel"
-      ]
-    },
-    "emailProvider": "Google Workspace",
-    "hasSpf": true,
-    "hasDmarc": true,
-    "dnsVerifiedTools": [
-      "Stripe",
-      "Notion",
-      "Linear",
-      "Apple Business",
-      "Google Workspace"
-    ],
-    "scrapedAt": "2026-12-02T14:50:03.040Z"
-  },
-  {
-    "domain": "vercel.com",
-    "website": "https://vercel.com/",
-    "scrapeStatus": "ok",
-    "httpStatus": 200,
-    "error": null,
-    "pagesScanned": 3,
-    "companyName": "Vercel Inc.",
-    "title": "Agentic Infrastructure - Vercel",
-    "metaDescription": "The autonomous stack for every app and agent.",
-    "language": "en",
-    "logoUrl": "https://lishhsx6kmthaacj.public.blob.vercel-storage.com/vercel-wordmark.svg",
-    "emails": [
-      "tammytriangle@yourcompany.com"
-    ],
-    "salesEmails": [],
-    "supportEmails": [],
-    "pressEmails": [],
-    "hrEmails": [],
-    "generalEmails": [
-      "tammytriangle@yourcompany.com"
-    ],
-    "phones": [],
-    "linkedinUrl": "https://www.linkedin.com/company/vercel",
-    "twitterUrl": "https://x.com/vercel",
-    "githubUrl": "https://github.com/vercel",
-    "youtubeUrl": "https://www.youtube.com/@VercelHQ",
-    "instagramUrl": "https://www.instagram.com/vercel",
-    "facebookUrl": "https://www.facebook.com/VercelHQ",
-    "tiktokUrl": null,
-    "hasPricingPage": true,
-    "pricingUrl": "https://vercel.com/pricing",
-    "careersUrl": "https://vercel.com/careers",
-    "atsPlatform": null,
-    "atsBoardUrl": null,
-    "techStack": [
-      "Amazon SES",
-      "Apple Business",
-      "DocuSign",
-      "Microsoft 365",
-      "Next.js",
-      "OpenAI",
-      "Postmark",
-      "Salesforce",
-      "SendGrid",
-      "Stripe",
-      "Tailwind CSS",
-      "Vercel",
-      "Zoom"
-    ],
-    "techStackByCategory": {
-      "crm_marketing": [
-        "Salesforce"
-      ],
-      "payments": [
-        "Stripe"
-      ],
-      "productivity": [
-        "Apple Business",
-        "DocuSign",
-        "Zoom"
-      ],
-      "email_infra": [
-        "Amazon SES",
-        "Microsoft 365",
-        "Postmark",
-        "SendGrid"
-      ],
-      "ai": [
-        "OpenAI"
-      ],
-      "framework": [
-        "Next.js",
-        "Tailwind CSS"
-      ],
-      "cdn_hosting": [
-        "Vercel"
-      ]
-    },
-    "emailProvider": "Google Workspace",
-    "hasSpf": true,
-    "hasDmarc": true,
-    "dnsVerifiedTools": [
-      "Salesforce",
-      "Stripe",
-      "Zoom",
-      "DocuSign",
-      "SendGrid",
-      "Postmark",
-      "Amazon SES",
-      "OpenAI",
-      "Apple Business",
-      "Microsoft 365"
-    ],
-    "scrapedAt": "2026-12-02T14:50:03.040Z"
+    "scrapedAt": "2026-12-02T15:12:24.195Z"
   },
   {
     "domain": "posthog.com",
@@ -467,7 +261,7 @@
       "Google Workspace",
       "Microsoft 365"
     ],
-    "scrapedAt": "2026-12-02T14:50:03.040Z"
+    "scrapedAt": "2026-12-02T15:12:24.195Z"
   },
   {
     "domain": "supabase.com",
@@ -534,7 +328,179 @@
       "Zoom",
       "Google Workspace"
     ],
-    "scrapedAt": "2026-12-02T14:50:03.040Z"
+    "scrapedAt": "2026-12-02T15:12:24.195Z"
+  },
+  {
+    "domain": "vercel.com",
+    "website": "https://vercel.com/",
+    "scrapeStatus": "ok",
+    "httpStatus": 200,
+    "error": null,
+    "pagesScanned": 3,
+    "companyName": "Vercel Inc.",
+    "title": "Agentic Infrastructure - Vercel",
+    "metaDescription": "The autonomous stack for every app and agent.",
+    "language": "en",
+    "logoUrl": "https://lishhsx6kmthaacj.public.blob.vercel-storage.com/vercel-wordmark.svg",
+    "emails": [],
+    "salesEmails": [],
+    "supportEmails": [],
+    "pressEmails": [],
+    "hrEmails": [],
+    "generalEmails": [],
+    "phones": [],
+    "linkedinUrl": "https://www.linkedin.com/company/vercel",
+    "twitterUrl": "https://x.com/vercel",
+    "githubUrl": "https://github.com/vercel",
+    "youtubeUrl": "https://www.youtube.com/@VercelHQ",
+    "instagramUrl": "https://www.instagram.com/vercel",
+    "facebookUrl": "https://www.facebook.com/VercelHQ",
+    "tiktokUrl": null,
+    "hasPricingPage": true,
+    "pricingUrl": "https://vercel.com/pricing",
+    "careersUrl": "https://vercel.com/careers",
+    "atsPlatform": null,
+    "atsBoardUrl": null,
+    "techStack": [
+      "Amazon SES",
+      "Apple Business",
+      "DocuSign",
+      "Microsoft 365",
+      "Next.js",
+      "OpenAI",
+      "Postmark",
+      "Salesforce",
+      "SendGrid",
+      "Stripe",
+      "Tailwind CSS",
+      "Vercel",
+      "Zoom"
+    ],
+    "techStackByCategory": {
+      "crm_marketing": [
+        "Salesforce"
+      ],
+      "payments": [
+        "Stripe"
+      ],
+      "productivity": [
+        "Apple Business",
+        "DocuSign",
+        "Zoom"
+      ],
+      "email_infra": [
+        "Amazon SES",
+        "Microsoft 365",
+        "Postmark",
+        "SendGrid"
+      ],
+      "ai": [
+        "OpenAI"
+      ],
+      "framework": [
+        "Next.js",
+        "Tailwind CSS"
+      ],
+      "cdn_hosting": [
+        "Vercel"
+      ]
+    },
+    "emailProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "dnsVerifiedTools": [
+      "Salesforce",
+      "Stripe",
+      "Zoom",
+      "DocuSign",
+      "SendGrid",
+      "Postmark",
+      "Amazon SES",
+      "OpenAI",
+      "Apple Business",
+      "Microsoft 365"
+    ],
+    "scrapedAt": "2026-12-02T15:12:24.195Z"
+  },
+  {
+    "domain": "cal.com",
+    "website": "https://cal.com/",
+    "scrapeStatus": "ok",
+    "httpStatus": 200,
+    "error": null,
+    "pagesScanned": 3,
+    "companyName": "Cal.com",
+    "title": "Cal.com | Scheduling Software for Online Bookings",
+    "metaDescription": "The highest-rated scheduling system that helps you grow your business and better find time.",
+    "language": "en",
+    "logoUrl": "https://cal.com/landing/cal-app-icon-lg.png",
+    "emails": [],
+    "salesEmails": [],
+    "supportEmails": [],
+    "pressEmails": [],
+    "hrEmails": [],
+    "generalEmails": [],
+    "phones": [],
+    "linkedinUrl": "https://www.linkedin.com/company/cal-com",
+    "twitterUrl": "https://x.com/calcom",
+    "githubUrl": "https://github.com/calcom/cal.com",
+    "youtubeUrl": "https://www.youtube.com/@calcominc",
+    "instagramUrl": "https://www.instagram.com/cal.com.inc",
+    "facebookUrl": null,
+    "tiktokUrl": null,
+    "hasPricingPage": true,
+    "pricingUrl": "https://cal.com/pricing",
+    "careersUrl": "https://cal.com/jobs",
+    "atsPlatform": null,
+    "atsBoardUrl": null,
+    "techStack": [
+      "Apple Business",
+      "Cloudflare",
+      "Google Workspace",
+      "HubSpot",
+      "Microsoft 365",
+      "Next.js",
+      "OpenAI",
+      "SendGrid",
+      "Tailwind CSS",
+      "Vercel"
+    ],
+    "techStackByCategory": {
+      "crm_marketing": [
+        "HubSpot"
+      ],
+      "email_infra": [
+        "Google Workspace",
+        "Microsoft 365",
+        "SendGrid"
+      ],
+      "ai": [
+        "OpenAI"
+      ],
+      "productivity": [
+        "Apple Business"
+      ],
+      "framework": [
+        "Next.js",
+        "Tailwind CSS"
+      ],
+      "cdn_hosting": [
+        "Cloudflare",
+        "Vercel"
+      ]
+    },
+    "emailProvider": "Google Workspace",
+    "hasSpf": true,
+    "hasDmarc": true,
+    "dnsVerifiedTools": [
+      "HubSpot",
+      "SendGrid",
+      "OpenAI",
+      "Apple Business",
+      "Google Workspace",
+      "Microsoft 365"
+    ],
+    "scrapedAt": "2026-12-02T15:12:24.195Z"
   },
   {
     "domain": "linear.app",
@@ -549,7 +515,6 @@
     "language": "en",
     "logoUrl": "https://linear.app/favicon.ico?v=2",
     "emails": [
-      "hello@linear.app",
       "questions.hello@linear.app"
     ],
     "salesEmails": [],
@@ -557,7 +522,6 @@
     "pressEmails": [],
     "hrEmails": [],
     "generalEmails": [
-      "hello@linear.app",
       "questions.hello@linear.app"
     ],
     "phones": [],
@@ -639,88 +603,90 @@
       "Google Workspace",
       "Microsoft 365"
     ],
-    "scrapedAt": "2026-12-02T14:50:03.040Z"
+    "scrapedAt": "2026-12-02T15:12:24.195Z"
   },
   {
-    "domain": "cal.com",
-    "website": "https://cal.com/",
+    "domain": "resend.com",
+    "website": "https://resend.com/",
     "scrapeStatus": "ok",
     "httpStatus": 200,
     "error": null,
     "pagesScanned": 3,
-    "companyName": "Cal.com",
-    "title": "Cal.com | Scheduling Software for Online Bookings",
-    "metaDescription": "The highest-rated scheduling system that helps you grow your business and better find time.",
+    "companyName": "Resend",
+    "title": "Resend · Email for developers",
+    "metaDescription": "The best way to reach humans instead of spam folders. Deliver transactional and marketing emails at scale.",
     "language": "en",
-    "logoUrl": "https://cal.com/landing/cal-app-icon-lg.png",
+    "logoUrl": "https://resend.com/static/logo-black-square.png",
     "emails": [
-      "press@cal.com",
-      "privacy@cal.com",
-      "security@cal.com",
-      "support@cal.com",
-      "u003esupport@cal.com",
-      "jane@company.com"
+      "bu@resend.com",
+      "jonni@resend.com",
+      "zeh@resend.com",
+      "zeno@resend.com",
+      "agotestsendfromyour.name@acme.comto",
+      "delivered@resend.dev",
+      "nowliam@figma.comopenedyour",
+      "onboarding@resend.dev",
+      "works.delivereddelivered@resend.devsendhttp"
     ],
     "salesEmails": [],
-    "supportEmails": [
-      "support@cal.com"
-    ],
-    "pressEmails": [
-      "press@cal.com",
-      "privacy@cal.com"
-    ],
+    "supportEmails": [],
+    "pressEmails": [],
     "hrEmails": [],
     "generalEmails": [
-      "security@cal.com",
-      "u003esupport@cal.com",
-      "jane@company.com"
+      "bu@resend.com",
+      "jonni@resend.com",
+      "zeh@resend.com",
+      "zeno@resend.com",
+      "agotestsendfromyour.name@acme.comto",
+      "delivered@resend.dev",
+      "nowliam@figma.comopenedyour",
+      "onboarding@resend.dev",
+      "works.delivereddelivered@resend.devsendhttp"
     ],
     "phones": [],
-    "linkedinUrl": "https://www.linkedin.com/company/cal-com",
-    "twitterUrl": "https://x.com/calcom",
-    "githubUrl": "https://github.com/calcom/cal.com",
-    "youtubeUrl": "https://www.youtube.com/@calcominc",
-    "instagramUrl": "https://www.instagram.com/cal.com.inc",
+    "linkedinUrl": "https://www.linkedin.com/company/resend",
+    "twitterUrl": "https://x.com/resend",
+    "githubUrl": "https://github.com/resend",
+    "youtubeUrl": "https://www.youtube.com/@resendlabs",
+    "instagramUrl": null,
     "facebookUrl": null,
     "tiktokUrl": null,
     "hasPricingPage": true,
-    "pricingUrl": "https://cal.com/pricing",
-    "careersUrl": "https://cal.com/jobs",
+    "pricingUrl": "https://resend.com/pricing",
+    "careersUrl": "https://resend.com/careers",
     "atsPlatform": null,
     "atsBoardUrl": null,
     "techStack": [
       "Apple Business",
-      "Cloudflare",
       "Google Workspace",
-      "HubSpot",
-      "Microsoft 365",
+      "Linear",
       "Next.js",
-      "OpenAI",
-      "SendGrid",
+      "Notion",
+      "PostHog",
+      "Stripe",
       "Tailwind CSS",
       "Vercel"
     ],
     "techStackByCategory": {
-      "crm_marketing": [
-        "HubSpot"
-      ],
-      "email_infra": [
-        "Google Workspace",
-        "Microsoft 365",
-        "SendGrid"
-      ],
-      "ai": [
-        "OpenAI"
+      "payments": [
+        "Stripe"
       ],
       "productivity": [
-        "Apple Business"
+        "Apple Business",
+        "Linear",
+        "Notion"
+      ],
+      "email_infra": [
+        "Google Workspace"
       ],
       "framework": [
         "Next.js",
         "Tailwind CSS"
       ],
+      "analytics": [
+        "PostHog"
+      ],
       "cdn_hosting": [
-        "Cloudflare",
         "Vercel"
       ]
     },
@@ -728,13 +694,12 @@
     "hasSpf": true,
     "hasDmarc": true,
     "dnsVerifiedTools": [
-      "HubSpot",
-      "SendGrid",
-      "OpenAI",
+      "Stripe",
+      "Notion",
+      "Linear",
       "Apple Business",
-      "Google Workspace",
-      "Microsoft 365"
+      "Google Workspace"
     ],
-    "scrapedAt": "2026-12-02T14:50:03.040Z"
+    "scrapedAt": "2026-12-02T15:12:24.195Z"
   }
 ]
