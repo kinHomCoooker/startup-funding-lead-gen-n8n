@@ -1,11 +1,11 @@
 {
-  "name": "Daily SEC Form D Funded US Startups → Google Sheets (Exclude VC Funds)",
+  "name": "Daily SEC Form D Funded US Startups → Google Sheets (Deduped & Sorted by Amount Sold)",
   "nodes": [
     {
       "parameters": {
-        "content": "## Daily SEC Form D Startup Funding Pipeline\n\n**What it does:**\n1. Runs every weekday morning at 08:00\n2. Pulls newly filed US **SEC Form D** equity raises via `kidmankin/sec-edgar-funding-scraper`\n3. Automatically sets `excludeFunds: true` to strip out VC/PE/hedge funds and keep **real operating startups**\n4. Formats amount raised, executive/CEO names, phone, and state\n5. Appends clean leads directly to Google Sheets\n\n**Setup (2 minutes):**\n- In **Fetch SEC Form D Filings**, replace `YOUR_APIFY_API_TOKEN` with your Apify Personal API Token (free Apify accounts include $5/mo credit = ~2,500 filings/mo).\n- In **Append to Google Sheets**, connect your Google Sheets credential and select your spreadsheet.",
-        "height": 340,
-        "width": 440,
+        "content": "## Daily SEC Form D Startup Funding Pipeline\n\n**What it does:**\n1. Runs every weekday morning at 08:00\n2. Pulls newly filed US **SEC Form D** equity raises via `kidmankin/sec-edgar-funding-scraper` (`excludeFunds: true`, filtered by `minAmountSold`)\n3. **Cross-run deduplication** by `accessionNumber` via n8n workflow static data (running twice in a row appends **0 duplicate rows**)\n4. Scores priority & sorts descending by **actual capital raised (`totalAmountSold`)** while preserving `totalOfferingAmount`\n5. Upserts/appends clean leads into Google Sheets (matched by `accessionNumber`)\n\n**Setup (2 minutes):**\n- In **Fetch SEC Form D Filings**, set `APIFY_API_TOKEN` env var or replace `YOUR_APIFY_API_TOKEN`.\n- In **Upsert to Google Sheets**, connect your Google Sheets credential and select your spreadsheet.",
+        "height": 360,
+        "width": 460,
         "color": 4
       },
       "id": "note-sec-setup",
@@ -46,7 +46,7 @@
         },
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"daysBack\": 2,\n  \"excludeFunds\": true,\n  \"industries\": [\"Technology\"],\n  \"minOfferingAmount\": 500000,\n  \"maxFilings\": 50\n}",
+        "jsonBody": "{\n  \"daysBack\": 2,\n  \"excludeFunds\": true,\n  \"industries\": [\"Technology\"],\n  \"minAmountSold\": 500000,\n  \"maxFilings\": 50\n}",
         "options": {
           "timeout": 120000
         }
@@ -59,17 +59,17 @@
     },
     {
       "parameters": {
-        "jsCode": "// Normalize SEC Form D filings into outreach-ready spreadsheet rows\nreturn items.map(({ json }) => {\n  const offering = Number(json.totalOfferingAmount || 0);\n  const sold = Number(json.totalAmountSold || 0);\n  const execs = Array.isArray(json.executives)\n    ? json.executives.map(e => typeof e === 'string' ? e : [e.name, e.clarification || e.relationships?.join('/')].filter(Boolean).join(' - ')).join('; ')\n    : (Array.isArray(json.executiveNames) ? json.executiveNames.join('; ') : '');\n\n  const priority = offering >= 5000000 ? 'Tier 1 ($5M+)' : offering >= 1000000 ? 'Tier 2 ($1M-$5M)' : 'Tier 3 (<$1M)';\n\n  return {\n    json: {\n      filingDate: json.filingDate || '',\n      companyName: json.entityName || '',\n      industry: json.industryGroup || '',\n      state: json.state || '',\n      city: json.city || '',\n      phone: json.phone || '',\n      totalOfferingUsd: offering || null,\n      totalSoldUsd: sold || null,\n      investorsCount: json.totalInvestors ?? null,\n      priority,\n      executives: execs,\n      secFilingUrl: json.secFilingUrl || json.secXmlUrl || '',\n      cik: json.cik || ''\n    }\n  };\n});"
+        "jsCode": "// Cross-run deduplication by accessionNumber + priority scoring & sorting by totalAmountSold\nconst staticData = $getWorkflowStaticData('global');\nif (!Array.isArray(staticData.seenAccessions)) {\n  staticData.seenAccessions = [];\n}\nconst seenSet = new Set(staticData.seenAccessions);\nconst freshRows = [];\n\nfor (const { json } of items) {\n  const accession = String(json.accessionNumber || '').trim();\n  const dedupeKey = accession || `${json.cik || ''}:${json.filingDate || ''}:${json.entityName || ''}`;\n  if (!dedupeKey || seenSet.has(dedupeKey)) continue;\n\n  const sold = Number(json.totalAmountSold || 0);\n  const offering = Number(json.totalOfferingAmount || 0);\n  const execs = Array.isArray(json.executives)\n    ? json.executives.map(e => typeof e === 'string' ? e : [e.name, e.clarification || e.relationships?.join('/')].filter(Boolean).join(' - ')).join('; ')\n    : (Array.isArray(json.executiveNames) ? json.executiveNames.join('; ') : '');\n\n  // Score priority strictly by capital actually sold/raised (totalAmountSold)\n  const priority = sold >= 5000000 ? 'Tier 1 ($5M+ Sold)' : sold >= 1000000 ? 'Tier 2 ($1M-$5M Sold)' : 'Tier 3 (<$1M Sold)';\n\n  seenSet.add(dedupeKey);\n  staticData.seenAccessions.push(dedupeKey);\n\n  freshRows.push({\n    json: {\n      accessionNumber: accession,\n      filingDate: json.filingDate || '',\n      companyName: json.entityName || '',\n      industry: json.industryGroup || '',\n      state: json.state || '',\n      city: json.city || '',\n      phone: json.phone || '',\n      totalAmountSoldUsd: sold || 0,\n      totalOfferingAmountUsd: offering || null,\n      investorsCount: json.totalInvestors ?? null,\n      priority,\n      executives: execs,\n      secFilingUrl: json.secFilingUrl || json.secXmlUrl || '',\n      cik: json.cik || ''\n    }\n  });\n}\n\n// Keep static dedup buffer bounded to last 2,000 filings\nif (staticData.seenAccessions.length > 2000) {\n  staticData.seenAccessions = staticData.seenAccessions.slice(-2000);\n}\n\n// Sort descending by actual capital raised (totalAmountSoldUsd)\nfreshRows.sort((a, b) => (b.json.totalAmountSoldUsd || 0) - (a.json.totalAmountSoldUsd || 0));\n\nreturn freshRows;"
       },
       "id": "code-format-sec",
-      "name": "Format & Score Leads",
+      "name": "Dedup, Score & Sort by Amount Sold",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "position": [740, 440]
     },
     {
       "parameters": {
-        "operation": "append",
+        "operation": "appendOrUpdate",
         "documentId": {
           "__rl": true,
           "value": "YOUR_GOOGLE_SHEET_ID",
@@ -82,15 +82,16 @@
         },
         "columns": {
           "mappingMode": "autoMapInputData",
+          "matchingColumns": ["accessionNumber"],
           "value": {}
         },
         "options": {}
       },
       "id": "sheets-sec-append",
-      "name": "Append to Google Sheets",
+      "name": "Upsert to Google Sheets",
       "type": "n8n-nodes-base.googleSheets",
       "typeVersion": 4.5,
-      "position": [1000, 440]
+      "position": [1020, 440]
     }
   ],
   "connections": {
@@ -109,18 +110,18 @@
       "main": [
         [
           {
-            "node": "Format & Score Leads",
+            "node": "Dedup, Score & Sort by Amount Sold",
             "type": "main",
             "index": 0
           }
         ]
       ]
     },
-    "Format & Score Leads": {
+    "Dedup, Score & Sort by Amount Sold": {
       "main": [
         [
           {
-            "node": "Append to Google Sheets",
+            "node": "Upsert to Google Sheets",
             "type": "main",
             "index": 0
           }

@@ -1,10 +1,10 @@
 {
-  "name": "Tech Hiring Buying-Signal Monitor (ATS + Welcome to the Jungle) → Slack",
+  "name": "Tech Hiring Buying-Signal Monitor (ATS + Welcome to the Jungle, Deduped) → Slack",
   "nodes": [
     {
       "parameters": {
-        "content": "## B2B Hiring Buying-Signal Monitor\n\n**Why track hiring?** When a target account opens roles like *Head of Sales*, *AI Engineer*, or *RevOps*, they actively have budget.\n\n**Two parallel feeds:**\n- **Target Account ATS Boards** (`kidmankin/ats-jobs-scraper`, $0.90/1K): Monitors Greenhouse, Ashby, and Lever boards directly via official JSON APIs.\n- **EU/US Tech Market Radar** (`kidmankin/welcome-to-the-jungle-jobs-scraper`, $1.20/1K): Tracks fresh roles with salary & remote metadata on Welcome to the Jungle.\n\n**Setup:** Add your `APIFY_API_TOKEN` and connect a Slack credential + channel.",
-        "height": 300,
+        "content": "## B2B Hiring Buying-Signal Monitor (Zero Duplicate Alerts)\n\n**Why track hiring?** When a target account opens roles like *Head of Sales*, *AI Engineer*, or *RevOps*, they actively have budget.\n\n**Two parallel feeds:**\n- **Target Account ATS Boards** (`kidmankin/ats-jobs-scraper`, $0.90/1K): Monitors Greenhouse, Ashby, and Lever boards directly via official JSON APIs.\n- **EU/US Tech Market Radar** (`kidmankin/welcome-to-the-jungle-jobs-scraper`, $1.20/1K): Tracks fresh roles with salary & remote metadata on Welcome to the Jungle.\n\n**Cross-run deduplication:** Persists seen `source:jobId` keys in n8n workflow static data so already-alerted roles are never re-posted. If no brand-new roles appear, Slack is skipped completely.\n\n**Setup:** Add your `APIFY_API_TOKEN` and connect a Slack credential + channel.",
+        "height": 340,
         "width": 460,
         "color": 6
       },
@@ -95,10 +95,10 @@
     },
     {
       "parameters": {
-        "jsCode": "// Build a compact Slack digest of top hiring buying signals\nconst lines = items.slice(0, 15).map(({ json }) => {\n  const source = json.ats ? json.ats.toUpperCase() : 'WTTJ';\n  const company = json.companyName || json.companySlug || 'Unknown';\n  const title = json.title || 'Open Role';\n  const loc = json.location || json.city || json.country || (json.isRemote ? 'Remote' : '');\n  const salary = json.salaryFormatted || json.compensation || '';\n  const url = json.jobUrl || '';\n  const meta = [loc, salary].filter(Boolean).join(' | ');\n  return `• *[${source}] ${company}* — <${url}|${title}>${meta ? ` (${meta})` : ''}`;\n});\n\nreturn [{\n  json: {\n    slackText: `*Daily Hiring Buying-Signal Digest (${items.length} roles matched)*\\n\\n` + (lines.join('\\n') || 'No new matching roles today.')\n  }\n}];"
+        "jsCode": "// Cross-run deduplication by source + jobId so Slack never receives duplicate alerts\nconst staticData = $getWorkflowStaticData('global');\nif (!Array.isArray(staticData.seenJobKeys)) {\n  staticData.seenJobKeys = [];\n}\nconst seenSet = new Set(staticData.seenJobKeys);\nconst freshItems = [];\n\nfor (const { json } of items) {\n  const source = String(json.ats || json.portal || 'wttj').toLowerCase();\n  const rawId = String(json.jobId || json.id || json.jobUrl || '').trim();\n  if (!rawId) continue;\n  const compositeKey = `${source}:${rawId}`;\n  if (seenSet.has(compositeKey)) continue;\n\n  seenSet.add(compositeKey);\n  staticData.seenJobKeys.push(compositeKey);\n  freshItems.push(json);\n}\n\n// Keep static dedup buffer bounded to last 5,000 seen jobs\nif (staticData.seenJobKeys.length > 5000) {\n  staticData.seenJobKeys = staticData.seenJobKeys.slice(-5000);\n}\n\n// Return empty array when no brand-new roles were found so Slack is NOT triggered\nif (freshItems.length === 0) {\n  return [];\n}\n\nconst lines = freshItems.slice(0, 15).map((json) => {\n  const source = json.ats ? json.ats.toUpperCase() : 'WTTJ';\n  const company = json.companyName || json.companySlug || 'Unknown';\n  const title = json.title || 'Open Role';\n  const loc = json.location || json.city || json.country || (json.isRemote ? 'Remote' : '');\n  const salary = json.salaryFormatted || json.compensation || '';\n  const url = json.jobUrl || '';\n  const meta = [loc, salary].filter(Boolean).join(' | ');\n  return `• *[${source}] ${company}* — <${url}|${title}>${meta ? ` (${meta})` : ''}`;\n});\n\nconst overflowNote = freshItems.length > 15 ? `\\n_...and ${freshItems.length - 15} more new role(s)._` : '';\n\nreturn [{\n  json: {\n    newRolesCount: freshItems.length,\n    slackText: `*Daily Hiring Buying-Signal Digest (${freshItems.length} new role${freshItems.length === 1 ? '' : 's'})*\\n\\n` + lines.join('\\n') + overflowNote\n  }\n}];"
       },
       "id": "code-format-slack",
-      "name": "Format Slack Digest",
+      "name": "Dedup New Roles & Format Slack Digest",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "position": [1000, 440]
@@ -164,14 +164,14 @@
       "main": [
         [
           {
-            "node": "Format Slack Digest",
+            "node": "Dedup New Roles & Format Slack Digest",
             "type": "main",
             "index": 0
           }
         ]
       ]
     },
-    "Format Slack Digest": {
+    "Dedup New Roles & Format Slack Digest": {
       "main": [
         [
           {
