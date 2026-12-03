@@ -3,9 +3,9 @@
   "nodes": [
     {
       "parameters": {
-        "content": "## Daily SEC Form D Startup Funding Pipeline\n\n**What it does:**\n1. Runs every weekday morning at 08:00\n2. Pulls newly filed US **SEC Form D** equity raises via `kidmankin/sec-edgar-funding-scraper` (`excludeFunds: true`, filtered by `minAmountSold`)\n3. **Cross-run deduplication** by `accessionNumber` via n8n workflow static data (running twice in a row appends **0 duplicate rows**)\n4. Scores priority & sorts descending by **actual capital raised (`totalAmountSold`)** while preserving `totalOfferingAmount`\n5. Upserts/appends clean leads into Google Sheets (matched by `accessionNumber`)\n\n**Setup (2 minutes):**\n- In **Fetch SEC Form D Filings**, set `APIFY_API_TOKEN` env var or replace `YOUR_APIFY_API_TOKEN`.\n- In **Upsert to Google Sheets**, connect your Google Sheets credential and select your spreadsheet.",
-        "height": 360,
-        "width": 460,
+        "content": "## Daily SEC Form D Startup Funding Pipeline\n\n**What it does:**\n1. Runs **every day at 08:00** with a **4-day rolling overlap** (`daysBack: 4`, `maxFilings: 200`) so Friday afternoon, weekend, and 3-day holiday filings never slip out of the window\n2. Pulls newly filed US **SEC Form D** equity raises via `kidmankin/sec-edgar-funding-scraper` (`excludeFunds: true`, filtered by `minAmountSold`)\n3. **Cross-run deduplication** by `accessionNumber` via n8n workflow static data (`$getWorkflowStaticData('global')` persists across active trigger runs; running twice in a row appends **0 duplicate rows**)\n4. Scores priority & sorts descending by **actual capital raised (`totalAmountSold`)** while preserving `totalOfferingAmount`\n5. Upserts/appends clean leads into Google Sheets (matched by `accessionNumber`)\n\n**Setup (2 minutes):**\n- In **Fetch SEC Form D Filings**, set `APIFY_API_TOKEN` env var or replace `YOUR_APIFY_API_TOKEN`. If you remove the `industries` or `minAmountSold` filter, raise `maxFilings` accordingly.\n- In **Upsert to Google Sheets**, connect your Google Sheets credential and select your spreadsheet.",
+        "height": 390,
+        "width": 470,
         "color": 4
       },
       "id": "note-sec-setup",
@@ -20,13 +20,13 @@
           "interval": [
             {
               "field": "cronExpression",
-              "expression": "0 8 * * 1-5"
+              "expression": "0 8 * * *"
             }
           ]
         }
       },
       "id": "trigger-daily-sec",
-      "name": "Weekday 8 AM Trigger",
+      "name": "Daily 8 AM Trigger",
       "type": "n8n-nodes-base.scheduleTrigger",
       "typeVersion": 1.2,
       "position": [220, 440]
@@ -46,9 +46,9 @@
         },
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"daysBack\": 2,\n  \"excludeFunds\": true,\n  \"industries\": [\"Technology\"],\n  \"minAmountSold\": 500000,\n  \"maxFilings\": 50\n}",
+        "jsonBody": "{\n  \"daysBack\": 4,\n  \"excludeFunds\": true,\n  \"industries\": [\"Technology\"],\n  \"minAmountSold\": 500000,\n  \"maxFilings\": 200\n}",
         "options": {
-          "timeout": 120000
+          "timeout": 240000
         }
       },
       "id": "http-sec-edgar",
@@ -95,7 +95,7 @@
     }
   ],
   "connections": {
-    "Weekday 8 AM Trigger": {
+    "Daily 8 AM Trigger": {
       "main": [
         [
           {
